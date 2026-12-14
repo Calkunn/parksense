@@ -633,7 +633,10 @@ void tampilkanStatusKeSerial() {
 
 void setup() {
     Serial.begin(115200);
+    delay(500);
+    Serial.println("Memulai sistem Smart Parking ESP32-S3...");
 
+    Serial.println("Tahap 1: Inisialisasi kamera...");
     if (!inisialisasiKamera()) {
         Serial.println("Gagal inisialisasi kamera");
         while (true) {
@@ -641,15 +644,19 @@ void setup() {
         }
     }
 
+    Serial.println("Tahap 2: Inisialisasi jaringan nirkabel...");
     inisialisasiJaringanNirkabel();
     inisialisasiPeladenWebPratinjau();
 
+    Serial.println("Tahap 3: Inisialisasi protokol lokal...");
     if (!inisialisasiProtokolNirkabelLokal()) {
         Serial.println("Gagal inisialisasi protokol lokal");
     }
 
+    Serial.println("Tahap 4: Kirim status awal...");
     kirimStatusKeSemuaPenerima();
     tanganiPengirimanKeServer();
+    Serial.println("Sistem siap berjalan.");
 }
 
 void loop() {
