@@ -1,0 +1,5885 @@
+{
+  "version": 1,
+  "type": "bounding-box-labels",
+  "boundingBoxes": {
+    "car_000000338718.jpg": [
+      {
+        "label": "car",
+        "x": 34,
+        "y": 36,
+        "width": 146,
+        "height": 93
+      },
+      {
+        "label": "car",
+        "x": 63,
+        "y": 12,
+        "width": 417,
+        "height": 169
+      }
+    ],
+    "car_000000526392.jpg": [
+      {
+        "label": "car",
+        "x": 37,
+        "y": 165,
+        "width": 131,
+        "height": 151
+      },
+      {
+        "label": "car",
+        "x": 137,
+        "y": 167,
+        "width": 293,
+        "height": 147
+      }
+    ],
+    "car_000000361142.jpg": [
+      {
+        "label": "car",
+        "x": 36,
+        "y": 396,
+        "width": 103,
+        "height": 64
+      },
+      {
+        "label": "car",
+        "x": 116,
+        "y": 375,
+        "width": 73,
+        "height": 47
+      },
+      {
+        "label": "car",
+        "x": 216,
+        "y": 385,
+        "width": 131,
+        "height": 86
+      }
+    ],
+    "car_000000111086.jpg": [
+      {
+        "label": "car",
+        "x": 288,
+        "y": 199,
+        "width": 150,
+        "height": 100
+      },
+      {
+        "label": "car",
+        "x": 313,
+        "y": 134,
+        "width": 126,
+        "height": 70
+      },
+      {
+        "label": "car",
+        "x": 203,
+        "y": 215,
+        "width": 84,
+        "height": 57
+      },
+      {
+        "label": "car",
+        "x": 218,
+        "y": 155,
+        "width": 99,
+        "height": 56
+      }
+    ],
+    "car_000000542625.jpg": [
+      {
+        "label": "car",
+        "x": 282,
+        "y": 111,
+        "width": 87,
+        "height": 47
+      },
+      {
+        "label": "car",
+        "x": 390,
+        "y": 112,
+        "width": 90,
+        "height": 59
+      },
+      {
+        "label": "car",
+        "x": 215,
+        "y": 166,
+        "width": 265,
+        "height": 193
+      }
+    ],
+    "car_000000293071.jpg": [
+      {
+        "label": "car",
+        "x": 0,
+        "y": 147,
+        "width": 87,
+        "height": 63
+      },
+      {
+        "label": "car",
+        "x": 71,
+        "y": 143,
+        "width": 200,
+        "height": 79
+      },
+      {
+        "label": "car",
+        "x": 263,
+        "y": 174,
+        "width": 57,
+        "height": 56
+      }
+    ],
+    "car_000000292997.jpg": [
+      {
+        "label": "car",
+        "x": 235,
+        "y": 186,
+        "width": 152,
+        "height": 50
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 159,
+        "width": 143,
+        "height": 128
+      }
+    ],
+    "car_000000376284.jpg": [
+      {
+        "label": "car",
+        "x": 36,
+        "y": 45,
+        "width": 57,
+        "height": 70
+      },
+      {
+        "label": "car",
+        "x": 69,
+        "y": 26,
+        "width": 175,
+        "height": 112
+      },
+      {
+        "label": "car",
+        "x": 334,
+        "y": 1,
+        "width": 145,
+        "height": 69
+      }
+    ],
+    "car_000000454661.jpg": [
+      {
+        "label": "car",
+        "x": 186,
+        "y": 139,
+        "width": 294,
+        "height": 131
+      },
+      {
+        "label": "car",
+        "x": 112,
+        "y": 156,
+        "width": 113,
+        "height": 87
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 139,
+        "width": 135,
+        "height": 141
+      }
+    ],
+    "car_000000263594.jpg": [
+      {
+        "label": "car",
+        "x": 33,
+        "y": 136,
+        "width": 409,
+        "height": 142
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 161,
+        "width": 57,
+        "height": 75
+      }
+    ],
+    "car_000000162858.jpg": [
+      {
+        "label": "car",
+        "x": 38,
+        "y": 259,
+        "width": 118,
+        "height": 99
+      },
+      {
+        "label": "car",
+        "x": 226,
+        "y": 255,
+        "width": 95,
+        "height": 112
+      },
+      {
+        "label": "car",
+        "x": 197,
+        "y": 244,
+        "width": 103,
+        "height": 98
+      },
+      {
+        "label": "car",
+        "x": 61,
+        "y": 238,
+        "width": 86,
+        "height": 43
+      }
+    ],
+    "car_000000017627.jpg": [
+      {
+        "label": "car",
+        "x": 198,
+        "y": 176,
+        "width": 83,
+        "height": 50
+      },
+      {
+        "label": "car",
+        "x": 23,
+        "y": 175,
+        "width": 88,
+        "height": 71
+      },
+      {
+        "label": "car",
+        "x": 126,
+        "y": 178,
+        "width": 76,
+        "height": 46
+      }
+    ],
+    "car_000000097679.jpg": [
+      {
+        "label": "car",
+        "x": 78,
+        "y": 119,
+        "width": 313,
+        "height": 162
+      },
+      {
+        "label": "car",
+        "x": 269,
+        "y": 120,
+        "width": 206,
+        "height": 128
+      }
+    ],
+    "car_000000377946.jpg": [
+      {
+        "label": "car",
+        "x": 382,
+        "y": 189,
+        "width": 97,
+        "height": 130
+      },
+      {
+        "label": "car",
+        "x": 1,
+        "y": 140,
+        "width": 61,
+        "height": 66
+      }
+    ],
+    "car_000000338986.jpg": [
+      {
+        "label": "car",
+        "x": 221,
+        "y": 392,
+        "width": 81,
+        "height": 78
+      },
+      {
+        "label": "car",
+        "x": 213,
+        "y": 380,
+        "width": 89,
+        "height": 58
+      }
+    ],
+    "car_000000147223.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 117,
+        "width": 111,
+        "height": 103
+      },
+      {
+        "label": "car",
+        "x": 32,
+        "y": 106,
+        "width": 86,
+        "height": 43
+      }
+    ],
+    "car_000000400367.jpg": [
+      {
+        "label": "car",
+        "x": 11,
+        "y": 232,
+        "width": 111,
+        "height": 77
+      },
+      {
+        "label": "car",
+        "x": 100,
+        "y": 225,
+        "width": 68,
+        "height": 61
+      }
+    ],
+    "car_000000026204.jpg": [
+      {
+        "label": "car",
+        "x": 281,
+        "y": 193,
+        "width": 101,
+        "height": 54
+      },
+      {
+        "label": "car",
+        "x": 123,
+        "y": 182,
+        "width": 96,
+        "height": 67
+      }
+    ],
+    "car_000000274272.jpg": [
+      {
+        "label": "car",
+        "x": 19,
+        "y": 287,
+        "width": 142,
+        "height": 70
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 294,
+        "width": 62,
+        "height": 66
+      }
+    ],
+    "car_000000067213.jpg": [
+      {
+        "label": "car",
+        "x": 165,
+        "y": 247,
+        "width": 180,
+        "height": 60
+      },
+      {
+        "label": "car",
+        "x": 1,
+        "y": 229,
+        "width": 148,
+        "height": 80
+      },
+      {
+        "label": "car",
+        "x": 106,
+        "y": 243,
+        "width": 75,
+        "height": 60
+      },
+      {
+        "label": "car",
+        "x": 332,
+        "y": 256,
+        "width": 135,
+        "height": 51
+      }
+    ],
+    "car_000000098392.jpg": [
+      {
+        "label": "car",
+        "x": 183,
+        "y": 387,
+        "width": 177,
+        "height": 93
+      },
+      {
+        "label": "car",
+        "x": 263,
+        "y": 392,
+        "width": 97,
+        "height": 47
+      }
+    ],
+    "car_000000033854.jpg": [
+      {
+        "label": "car",
+        "x": 314,
+        "y": 167,
+        "width": 166,
+        "height": 150
+      },
+      {
+        "label": "car",
+        "x": 1,
+        "y": 163,
+        "width": 201,
+        "height": 152
+      }
+    ],
+    "car_000000001532.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 277,
+        "width": 89,
+        "height": 77
+      },
+      {
+        "label": "car",
+        "x": 169,
+        "y": 271,
+        "width": 147,
+        "height": 89
+      }
+    ],
+    "car_000000141597.jpg": [
+      {
+        "label": "car",
+        "x": 283,
+        "y": 176,
+        "width": 132,
+        "height": 87
+      },
+      {
+        "label": "car",
+        "x": 409,
+        "y": 182,
+        "width": 54,
+        "height": 65
+      }
+    ],
+    "car_000000085376.jpg": [
+      {
+        "label": "car",
+        "x": 29,
+        "y": 241,
+        "width": 116,
+        "height": 41
+      },
+      {
+        "label": "car",
+        "x": 2,
+        "y": 278,
+        "width": 66,
+        "height": 68
+      }
+    ],
+    "car_000000398742.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 304,
+        "width": 73,
+        "height": 72
+      },
+      {
+        "label": "car",
+        "x": 264,
+        "y": 310,
+        "width": 56,
+        "height": 60
+      }
+    ],
+    "car_000000322864.jpg": [
+      {
+        "label": "car",
+        "x": 0,
+        "y": 285,
+        "width": 320,
+        "height": 163
+      },
+      {
+        "label": "car",
+        "x": 236,
+        "y": 235,
+        "width": 84,
+        "height": 95
+      }
+    ],
+    "car_000000191013.jpg": [
+      {
+        "label": "car",
+        "x": 229,
+        "y": 414,
+        "width": 100,
+        "height": 46
+      },
+      {
+        "label": "car",
+        "x": 33,
+        "y": 412,
+        "width": 135,
+        "height": 68
+      }
+    ],
+    "car_000000228942.jpg": [
+      {
+        "label": "car",
+        "x": 404,
+        "y": 93,
+        "width": 76,
+        "height": 83
+      },
+      {
+        "label": "car",
+        "x": 1,
+        "y": 100,
+        "width": 285,
+        "height": 124
+      }
+    ],
+    "car_000000287291.jpg": [
+      {
+        "label": "car",
+        "x": 0,
+        "y": 217,
+        "width": 124,
+        "height": 139
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 176,
+        "width": 91,
+        "height": 69
+      }
+    ],
+    "car_000000214200.jpg": [
+      {
+        "label": "car",
+        "x": 22,
+        "y": 365,
+        "width": 298,
+        "height": 105
+      },
+      {
+        "label": "car",
+        "x": 227,
+        "y": 366,
+        "width": 91,
+        "height": 36
+      }
+    ],
+    "car_000000089556.jpg": [
+      {
+        "label": "car",
+        "x": 221,
+        "y": 117,
+        "width": 93,
+        "height": 53
+      },
+      {
+        "label": "car",
+        "x": 1,
+        "y": 125,
+        "width": 222,
+        "height": 165
+      }
+    ],
+    "car_000000172330.jpg": [
+      {
+        "label": "car",
+        "x": 46,
+        "y": 1,
+        "width": 434,
+        "height": 233
+      },
+      {
+        "label": "car",
+        "x": 1,
+        "y": 1,
+        "width": 202,
+        "height": 157
+      }
+    ],
+    "car_000000039484.jpg": [
+      {
+        "label": "car",
+        "x": 236,
+        "y": 252,
+        "width": 76,
+        "height": 42
+      },
+      {
+        "label": "car",
+        "x": 1,
+        "y": 261,
+        "width": 85,
+        "height": 66
+      }
+    ],
+    "car_000000423617.jpg": [
+      {
+        "label": "car",
+        "x": 95,
+        "y": 217,
+        "width": 104,
+        "height": 84
+      },
+      {
+        "label": "car",
+        "x": 306,
+        "y": 256,
+        "width": 118,
+        "height": 94
+      }
+    ],
+    "car_000000555597.jpg": [
+      {
+        "label": "car",
+        "x": 326,
+        "y": 306,
+        "width": 147,
+        "height": 72
+      },
+      {
+        "label": "car",
+        "x": 138,
+        "y": 318,
+        "width": 192,
+        "height": 65
+      }
+    ],
+    "car_000000412531.jpg": [
+      {
+        "label": "car",
+        "x": 341,
+        "y": 192,
+        "width": 136,
+        "height": 75
+      },
+      {
+        "label": "car",
+        "x": 305,
+        "y": 201,
+        "width": 64,
+        "height": 55
+      }
+    ],
+    "car_000000458702.jpg": [
+      {
+        "label": "car",
+        "x": 3,
+        "y": 336,
+        "width": 112,
+        "height": 38
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 335,
+        "width": 87,
+        "height": 41
+      }
+    ],
+    "car_000000369751.jpg": [
+      {
+        "label": "car",
+        "x": 87,
+        "y": 165,
+        "width": 104,
+        "height": 37
+      },
+      {
+        "label": "car",
+        "x": 177,
+        "y": 138,
+        "width": 143,
+        "height": 58
+      }
+    ],
+    "car_000000426372.jpg": [
+      {
+        "label": "car",
+        "x": 55,
+        "y": 78,
+        "width": 105,
+        "height": 99
+      },
+      {
+        "label": "car",
+        "x": 196,
+        "y": 105,
+        "width": 92,
+        "height": 68
+      }
+    ],
+    "car_000000078823.jpg": [
+      {
+        "label": "car",
+        "x": 7,
+        "y": 120,
+        "width": 350,
+        "height": 236
+      },
+      {
+        "label": "car",
+        "x": 1,
+        "y": 113,
+        "width": 140,
+        "height": 196
+      }
+    ],
+    "car_000000283318.jpg": [
+      {
+        "label": "car",
+        "x": 360,
+        "y": 207,
+        "width": 75,
+        "height": 56
+      }
+    ],
+    "car_000000111036.jpg": [
+      {
+        "label": "car",
+        "x": 189,
+        "y": 2,
+        "width": 130,
+        "height": 104
+      }
+    ],
+    "car_000000147725.jpg": [
+      {
+        "label": "car",
+        "x": 302,
+        "y": 131,
+        "width": 131,
+        "height": 68
+      }
+    ],
+    "car_000000224724.jpg": [
+      {
+        "label": "car",
+        "x": 214,
+        "y": 382,
+        "width": 102,
+        "height": 41
+      }
+    ],
+    "car_000000142472.jpg": [
+      {
+        "label": "car",
+        "x": 153,
+        "y": 279,
+        "width": 98,
+        "height": 47
+      }
+    ],
+    "car_000000553511.jpg": [
+      {
+        "label": "car",
+        "x": 47,
+        "y": 250,
+        "width": 136,
+        "height": 57
+      }
+    ],
+    "car_000000565563.jpg": [
+      {
+        "label": "car",
+        "x": 62,
+        "y": 172,
+        "width": 93,
+        "height": 77
+      }
+    ],
+    "car_000000210273.jpg": [
+      {
+        "label": "car",
+        "x": 313,
+        "y": 197,
+        "width": 62,
+        "height": 57
+      }
+    ],
+    "car_000000254814.jpg": [
+      {
+        "label": "car",
+        "x": 285,
+        "y": 231,
+        "width": 123,
+        "height": 89
+      }
+    ],
+    "car_000000527220.jpg": [
+      {
+        "label": "car",
+        "x": 3,
+        "y": 3,
+        "width": 156,
+        "height": 148
+      }
+    ],
+    "car_000000086220.jpg": [
+      {
+        "label": "car",
+        "x": 101,
+        "y": 157,
+        "width": 233,
+        "height": 95
+      }
+    ],
+    "car_000000436738.jpg": [
+      {
+        "label": "car",
+        "x": 254,
+        "y": 334,
+        "width": 126,
+        "height": 54
+      }
+    ],
+    "car_000000040083.jpg": [
+      {
+        "label": "car",
+        "x": 129,
+        "y": 131,
+        "width": 114,
+        "height": 70
+      }
+    ],
+    "car_000000491213.jpg": [
+      {
+        "label": "car",
+        "x": 45,
+        "y": 61,
+        "width": 182,
+        "height": 122
+      }
+    ],
+    "car_000000057149.jpg": [
+      {
+        "label": "car",
+        "x": 202,
+        "y": 202,
+        "width": 149,
+        "height": 114
+      }
+    ],
+    "car_000000460147.jpg": [
+      {
+        "label": "car",
+        "x": 402,
+        "y": 202,
+        "width": 78,
+        "height": 81
+      }
+    ],
+    "car_000000167122.jpg": [
+      {
+        "label": "car",
+        "x": 25,
+        "y": 162,
+        "width": 455,
+        "height": 198
+      }
+    ],
+    "car_000000354829.jpg": [
+      {
+        "label": "car",
+        "x": 78,
+        "y": 81,
+        "width": 278,
+        "height": 148
+      }
+    ],
+    "car_000000114770.jpg": [
+      {
+        "label": "car",
+        "x": 111,
+        "y": 105,
+        "width": 289,
+        "height": 146
+      }
+    ],
+    "car_000000277005.jpg": [
+      {
+        "label": "car",
+        "x": 294,
+        "y": 189,
+        "width": 121,
+        "height": 64
+      }
+    ],
+    "car_000000225532.jpg": [
+      {
+        "label": "car",
+        "x": 354,
+        "y": 212,
+        "width": 126,
+        "height": 125
+      }
+    ],
+    "car_000000453841.jpg": [
+      {
+        "label": "car",
+        "x": 193,
+        "y": 155,
+        "width": 194,
+        "height": 159
+      }
+    ],
+    "car_000000315450.jpg": [
+      {
+        "label": "car",
+        "x": 35,
+        "y": 173,
+        "width": 78,
+        "height": 51
+      }
+    ],
+    "car_000000151962.jpg": [
+      {
+        "label": "car",
+        "x": 49,
+        "y": 73,
+        "width": 304,
+        "height": 280
+      }
+    ],
+    "car_000000534394.jpg": [
+      {
+        "label": "car",
+        "x": 2,
+        "y": 168,
+        "width": 65,
+        "height": 90
+      }
+    ],
+    "car_000000279714.jpg": [
+      {
+        "label": "car",
+        "x": 166,
+        "y": 325,
+        "width": 152,
+        "height": 129
+      }
+    ],
+    "car_000000138979.jpg": [
+      {
+        "label": "car",
+        "x": 234,
+        "y": 131,
+        "width": 246,
+        "height": 185
+      }
+    ],
+    "car_000000213605.jpg": [
+      {
+        "label": "car",
+        "x": 269,
+        "y": 334,
+        "width": 91,
+        "height": 111
+      }
+    ],
+    "car_000000124798.jpg": [
+      {
+        "label": "car",
+        "x": 31,
+        "y": 224,
+        "width": 72,
+        "height": 53
+      }
+    ],
+    "car_000000475484.jpg": [
+      {
+        "label": "car",
+        "x": 106,
+        "y": 253,
+        "width": 98,
+        "height": 39
+      }
+    ],
+    "car_000000416885.jpg": [
+      {
+        "label": "car",
+        "x": 167,
+        "y": 1,
+        "width": 313,
+        "height": 152
+      }
+    ],
+    "car_000000198805.jpg": [
+      {
+        "label": "car",
+        "x": 8,
+        "y": 176,
+        "width": 97,
+        "height": 35
+      }
+    ],
+    "car_000000084170.jpg": [
+      {
+        "label": "car",
+        "x": 99,
+        "y": 196,
+        "width": 73,
+        "height": 57
+      }
+    ],
+    "car_000000367680.jpg": [
+      {
+        "label": "car",
+        "x": 287,
+        "y": 167,
+        "width": 103,
+        "height": 73
+      }
+    ],
+    "car_000000464824.jpg": [
+      {
+        "label": "car",
+        "x": 271,
+        "y": 0,
+        "width": 89,
+        "height": 56
+      }
+    ],
+    "car_000000499768.jpg": [
+      {
+        "label": "car",
+        "x": 32,
+        "y": 30,
+        "width": 125,
+        "height": 55
+      }
+    ],
+    "car_000000183246.jpg": [
+      {
+        "label": "car",
+        "x": 207,
+        "y": 0,
+        "width": 273,
+        "height": 384
+      }
+    ],
+    "car_000000543043.jpg": [
+      {
+        "label": "car",
+        "x": 195,
+        "y": 207,
+        "width": 281,
+        "height": 138
+      }
+    ],
+    "car_000000026926.jpg": [
+      {
+        "label": "car",
+        "x": 101,
+        "y": 120,
+        "width": 56,
+        "height": 64
+      }
+    ],
+    "car_000000334006.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 157,
+        "width": 134,
+        "height": 91
+      }
+    ],
+    "car_000000498286.jpg": [
+      {
+        "label": "car",
+        "x": 322,
+        "y": 252,
+        "width": 142,
+        "height": 63
+      }
+    ],
+    "car_000000017207.jpg": [
+      {
+        "label": "car",
+        "x": 362,
+        "y": 62,
+        "width": 117,
+        "height": 177
+      }
+    ],
+    "car_000000356612.jpg": [
+      {
+        "label": "car",
+        "x": 151,
+        "y": 141,
+        "width": 92,
+        "height": 75
+      }
+    ],
+    "car_000000269632.jpg": [
+      {
+        "label": "car",
+        "x": 416,
+        "y": 178,
+        "width": 64,
+        "height": 81
+      }
+    ],
+    "car_000000329614.jpg": [
+      {
+        "label": "car",
+        "x": 34,
+        "y": 149,
+        "width": 89,
+        "height": 35
+      }
+    ],
+    "car_000000493286.jpg": [
+      {
+        "label": "car",
+        "x": 51,
+        "y": 122,
+        "width": 398,
+        "height": 141
+      }
+    ],
+    "car_000000284725.jpg": [
+      {
+        "label": "car",
+        "x": 111,
+        "y": 218,
+        "width": 173,
+        "height": 65
+      }
+    ],
+    "car_000000565391.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 380,
+        "width": 76,
+        "height": 92
+      }
+    ],
+    "car_000000303818.jpg": [
+      {
+        "label": "car",
+        "x": 3,
+        "y": 149,
+        "width": 97,
+        "height": 58
+      }
+    ],
+    "car_000000439623.jpg": [
+      {
+        "label": "car",
+        "x": 55,
+        "y": 111,
+        "width": 247,
+        "height": 131
+      }
+    ],
+    "car_000000414133.jpg": [
+      {
+        "label": "car",
+        "x": 349,
+        "y": 149,
+        "width": 131,
+        "height": 104
+      }
+    ],
+    "car_000000076417.jpg": [
+      {
+        "label": "car",
+        "x": 143,
+        "y": 115,
+        "width": 337,
+        "height": 237
+      }
+    ],
+    "car_000000429011.jpg": [
+      {
+        "label": "car",
+        "x": 319,
+        "y": 153,
+        "width": 155,
+        "height": 70
+      }
+    ],
+    "car_000000499181.jpg": [
+      {
+        "label": "car",
+        "x": 15,
+        "y": 293,
+        "width": 131,
+        "height": 67
+      }
+    ],
+    "car_000000315187.jpg": [
+      {
+        "label": "car",
+        "x": 146,
+        "y": 263,
+        "width": 94,
+        "height": 38
+      }
+    ],
+    "car_000000555050.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 170,
+        "width": 225,
+        "height": 88
+      }
+    ],
+    "car_000000017178.jpg": [
+      {
+        "label": "car",
+        "x": 325,
+        "y": 81,
+        "width": 155,
+        "height": 239
+      }
+    ],
+    "car_000000508602.jpg": [
+      {
+        "label": "car",
+        "x": 2,
+        "y": 242,
+        "width": 478,
+        "height": 166
+      }
+    ],
+    "car_000000180878.jpg": [
+      {
+        "label": "car",
+        "x": 304,
+        "y": 151,
+        "width": 76,
+        "height": 83
+      }
+    ],
+    "car_000000520009.jpg": [
+      {
+        "label": "car",
+        "x": 0,
+        "y": 321,
+        "width": 208,
+        "height": 74
+      }
+    ],
+    "car_000000564336.jpg": [
+      {
+        "label": "car",
+        "x": 206,
+        "y": 117,
+        "width": 106,
+        "height": 47
+      }
+    ],
+    "car_000000243867.jpg": [
+      {
+        "label": "car",
+        "x": 2,
+        "y": 160,
+        "width": 176,
+        "height": 105
+      }
+    ],
+    "car_000000147338.jpg": [
+      {
+        "label": "car",
+        "x": 0,
+        "y": 57,
+        "width": 139,
+        "height": 101
+      }
+    ],
+    "car_000000155341.jpg": [
+      {
+        "label": "car",
+        "x": 114,
+        "y": 214,
+        "width": 181,
+        "height": 98
+      }
+    ],
+    "car_000000260470.jpg": [
+      {
+        "label": "car",
+        "x": 244,
+        "y": 44,
+        "width": 79,
+        "height": 50
+      }
+    ],
+    "car_000000297681.jpg": [
+      {
+        "label": "car",
+        "x": 303,
+        "y": 214,
+        "width": 96,
+        "height": 37
+      }
+    ],
+    "car_000000495146.jpg": [
+      {
+        "label": "car",
+        "x": 177,
+        "y": 283,
+        "width": 149,
+        "height": 77
+      }
+    ],
+    "car_000000227511.jpg": [
+      {
+        "label": "car",
+        "x": 63,
+        "y": 275,
+        "width": 154,
+        "height": 85
+      }
+    ],
+    "car_000000067616.jpg": [
+      {
+        "label": "car",
+        "x": 293,
+        "y": 255,
+        "width": 109,
+        "height": 78
+      }
+    ],
+    "car_000000125778.jpg": [
+      {
+        "label": "car",
+        "x": 72,
+        "y": 103,
+        "width": 62,
+        "height": 61
+      }
+    ],
+    "car_000000530099.jpg": [
+      {
+        "label": "car",
+        "x": 109,
+        "y": 225,
+        "width": 370,
+        "height": 129
+      }
+    ],
+    "car_000000310072.jpg": [
+      {
+        "label": "car",
+        "x": 0,
+        "y": 1,
+        "width": 102,
+        "height": 50
+      }
+    ],
+    "car_000000301376.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 377,
+        "width": 93,
+        "height": 82
+      }
+    ],
+    "car_000000283037.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 268,
+        "width": 69,
+        "height": 68
+      }
+    ],
+    "car_000000368335.jpg": [
+      {
+        "label": "car",
+        "x": 57,
+        "y": 157,
+        "width": 68,
+        "height": 88
+      }
+    ],
+    "car_000000397351.jpg": [
+      {
+        "label": "car",
+        "x": 189,
+        "y": 5,
+        "width": 291,
+        "height": 186
+      }
+    ],
+    "car_000000107087.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 126,
+        "width": 477,
+        "height": 191
+      }
+    ],
+    "car_000000500613.jpg": [
+      {
+        "label": "car",
+        "x": 417,
+        "y": 151,
+        "width": 63,
+        "height": 61
+      }
+    ],
+    "car_000000160012.jpg": [
+      {
+        "label": "car",
+        "x": 381,
+        "y": 4,
+        "width": 80,
+        "height": 51
+      }
+    ],
+    "car_000000165039.jpg": [
+      {
+        "label": "car",
+        "x": 287,
+        "y": 121,
+        "width": 138,
+        "height": 59
+      }
+    ],
+    "car_000000365207.jpg": [
+      {
+        "label": "car",
+        "x": 52,
+        "y": 195,
+        "width": 106,
+        "height": 152
+      }
+    ],
+    "car_000000121242.jpg": [
+      {
+        "label": "car",
+        "x": 363,
+        "y": 143,
+        "width": 70,
+        "height": 55
+      }
+    ],
+    "car_000000580418.jpg": [
+      {
+        "label": "car",
+        "x": 423,
+        "y": 187,
+        "width": 47,
+        "height": 72
+      }
+    ],
+    "car_000000490936.jpg": [
+      {
+        "label": "car",
+        "x": 283,
+        "y": 61,
+        "width": 56,
+        "height": 65
+      }
+    ],
+    "car_000000343218.jpg": [
+      {
+        "label": "car",
+        "x": 363,
+        "y": 95,
+        "width": 117,
+        "height": 48
+      },
+      {
+        "label": "car",
+        "x": 13,
+        "y": 99,
+        "width": 72,
+        "height": 49
+      },
+      {
+        "label": "car",
+        "x": 84,
+        "y": 102,
+        "width": 88,
+        "height": 44
+      },
+      {
+        "label": "person",
+        "x": 184,
+        "y": 80,
+        "width": 104,
+        "height": 211
+      },
+      {
+        "label": "car",
+        "x": 268,
+        "y": 90,
+        "width": 107,
+        "height": 67
+      }
+    ],
+    "car_000000458325.jpg": [
+      {
+        "label": "person",
+        "x": 222,
+        "y": 116,
+        "width": 55,
+        "height": 150
+      },
+      {
+        "label": "car",
+        "x": 364,
+        "y": 148,
+        "width": 116,
+        "height": 109
+      },
+      {
+        "label": "car",
+        "x": 336,
+        "y": 138,
+        "width": 102,
+        "height": 95
+      },
+      {
+        "label": "car",
+        "x": 318,
+        "y": 145,
+        "width": 46,
+        "height": 72
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 124,
+        "width": 142,
+        "height": 125
+      },
+      {
+        "label": "car",
+        "x": 3,
+        "y": 159,
+        "width": 98,
+        "height": 137
+      },
+      {
+        "label": "car",
+        "x": 306,
+        "y": 142,
+        "width": 54,
+        "height": 64
+      }
+    ],
+    "car_000000336232.jpg": [
+      {
+        "label": "car",
+        "x": 304,
+        "y": 105,
+        "width": 100,
+        "height": 75
+      },
+      {
+        "label": "car",
+        "x": 278,
+        "y": 166,
+        "width": 202,
+        "height": 151
+      },
+      {
+        "label": "car",
+        "x": 6,
+        "y": 109,
+        "width": 58,
+        "height": 71
+      },
+      {
+        "label": "car",
+        "x": 23,
+        "y": 105,
+        "width": 61,
+        "height": 55
+      },
+      {
+        "label": "car",
+        "x": 400,
+        "y": 102,
+        "width": 63,
+        "height": 53
+      },
+      {
+        "label": "person",
+        "x": 65,
+        "y": 100,
+        "width": 68,
+        "height": 130
+      }
+    ],
+    "car_000000144333.jpg": [
+      {
+        "label": "car",
+        "x": 3,
+        "y": 99,
+        "width": 202,
+        "height": 105
+      },
+      {
+        "label": "car",
+        "x": 228,
+        "y": 103,
+        "width": 74,
+        "height": 78
+      },
+      {
+        "label": "person",
+        "x": 88,
+        "y": 92,
+        "width": 149,
+        "height": 258
+      },
+      {
+        "label": "car",
+        "x": 158,
+        "y": 78,
+        "width": 125,
+        "height": 82
+      }
+    ],
+    "car_000000055150.jpg": [
+      {
+        "label": "car",
+        "x": 67,
+        "y": 99,
+        "width": 95,
+        "height": 82
+      },
+      {
+        "label": "car",
+        "x": 204,
+        "y": 85,
+        "width": 150,
+        "height": 103
+      },
+      {
+        "label": "person",
+        "x": 213,
+        "y": 81,
+        "width": 61,
+        "height": 90
+      },
+      {
+        "label": "car",
+        "x": 193,
+        "y": 75,
+        "width": 99,
+        "height": 101
+      }
+    ],
+    "car_000000122166.jpg": [
+      {
+        "label": "car",
+        "x": 240,
+        "y": 219,
+        "width": 95,
+        "height": 82
+      },
+      {
+        "label": "car",
+        "x": 275,
+        "y": 210,
+        "width": 65,
+        "height": 58
+      },
+      {
+        "label": "car",
+        "x": 119,
+        "y": 198,
+        "width": 124,
+        "height": 115
+      },
+      {
+        "label": "person",
+        "x": 58,
+        "y": 169,
+        "width": 59,
+        "height": 156
+      }
+    ],
+    "car_000000442456.jpg": [
+      {
+        "label": "car",
+        "x": 157,
+        "y": 52,
+        "width": 307,
+        "height": 133
+      },
+      {
+        "label": "car",
+        "x": 1,
+        "y": 70,
+        "width": 157,
+        "height": 87
+      },
+      {
+        "label": "person",
+        "x": 84,
+        "y": 25,
+        "width": 90,
+        "height": 188
+      }
+    ],
+    "car_000000274411.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 117,
+        "width": 295,
+        "height": 235
+      },
+      {
+        "label": "person",
+        "x": 111,
+        "y": 106,
+        "width": 88,
+        "height": 297
+      },
+      {
+        "label": "car",
+        "x": 236,
+        "y": 174,
+        "width": 83,
+        "height": 58
+      }
+    ],
+    "car_000000278705.jpg": [
+      {
+        "label": "car",
+        "x": 6,
+        "y": 101,
+        "width": 230,
+        "height": 103
+      },
+      {
+        "label": "car",
+        "x": 340,
+        "y": 110,
+        "width": 82,
+        "height": 89
+      },
+      {
+        "label": "person",
+        "x": 70,
+        "y": 86,
+        "width": 76,
+        "height": 131
+      },
+      {
+        "label": "person",
+        "x": 270,
+        "y": 88,
+        "width": 113,
+        "height": 163
+      }
+    ],
+    "car_000000261982.jpg": [
+      {
+        "label": "car",
+        "x": 0,
+        "y": 6,
+        "width": 189,
+        "height": 161
+      },
+      {
+        "label": "person",
+        "x": 64,
+        "y": 0,
+        "width": 224,
+        "height": 299
+      },
+      {
+        "label": "car",
+        "x": 268,
+        "y": 83,
+        "width": 74,
+        "height": 68
+      }
+    ],
+    "car_000000157928.jpg": [
+      {
+        "label": "car",
+        "x": 0,
+        "y": 75,
+        "width": 82,
+        "height": 111
+      },
+      {
+        "label": "car",
+        "x": 135,
+        "y": 77,
+        "width": 91,
+        "height": 74
+      },
+      {
+        "label": "person",
+        "x": 71,
+        "y": 19,
+        "width": 92,
+        "height": 256
+      }
+    ],
+    "car_000000192670.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 89,
+        "width": 122,
+        "height": 58
+      },
+      {
+        "label": "car",
+        "x": 165,
+        "y": 71,
+        "width": 134,
+        "height": 62
+      },
+      {
+        "label": "person",
+        "x": 276,
+        "y": 91,
+        "width": 109,
+        "height": 182
+      },
+      {
+        "label": "car",
+        "x": 270,
+        "y": 70,
+        "width": 117,
+        "height": 50
+      },
+      {
+        "label": "car",
+        "x": 42,
+        "y": 76,
+        "width": 79,
+        "height": 42
+      }
+    ],
+    "car_000000538364.jpg": [
+      {
+        "label": "car",
+        "x": 196,
+        "y": 104,
+        "width": 104,
+        "height": 98
+      },
+      {
+        "label": "person",
+        "x": 281,
+        "y": 106,
+        "width": 101,
+        "height": 181
+      },
+      {
+        "label": "car",
+        "x": 360,
+        "y": 117,
+        "width": 57,
+        "height": 64
+      }
+    ],
+    "car_000000480021.jpg": [
+      {
+        "label": "car",
+        "x": 227,
+        "y": 73,
+        "width": 112,
+        "height": 47
+      },
+      {
+        "label": "car",
+        "x": 86,
+        "y": 80,
+        "width": 116,
+        "height": 43
+      },
+      {
+        "label": "person",
+        "x": 273,
+        "y": 40,
+        "width": 158,
+        "height": 313
+      },
+      {
+        "label": "person",
+        "x": 384,
+        "y": 44,
+        "width": 96,
+        "height": 278
+      },
+      {
+        "label": "person",
+        "x": 75,
+        "y": 58,
+        "width": 93,
+        "height": 147
+      },
+      {
+        "label": "person",
+        "x": 2,
+        "y": 40,
+        "width": 87,
+        "height": 178
+      }
+    ],
+    "car_000000537506.jpg": [
+      {
+        "label": "car",
+        "x": 84,
+        "y": 39,
+        "width": 182,
+        "height": 99
+      },
+      {
+        "label": "person",
+        "x": 21,
+        "y": 60,
+        "width": 105,
+        "height": 253
+      },
+      {
+        "label": "person",
+        "x": 406,
+        "y": 64,
+        "width": 74,
+        "height": 142
+      },
+      {
+        "label": "person",
+        "x": 191,
+        "y": 57,
+        "width": 63,
+        "height": 193
+      },
+      {
+        "label": "car",
+        "x": 256,
+        "y": 42,
+        "width": 97,
+        "height": 46
+      }
+    ],
+    "car_000000383289.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 123,
+        "width": 261,
+        "height": 202
+      },
+      {
+        "label": "person",
+        "x": 242,
+        "y": 28,
+        "width": 158,
+        "height": 230
+      },
+      {
+        "label": "car",
+        "x": 237,
+        "y": 111,
+        "width": 242,
+        "height": 89
+      }
+    ],
+    "car_000000579902.jpg": [
+      {
+        "label": "person",
+        "x": 150,
+        "y": 174,
+        "width": 137,
+        "height": 203
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 179,
+        "width": 146,
+        "height": 65
+      },
+      {
+        "label": "car",
+        "x": 254,
+        "y": 179,
+        "width": 107,
+        "height": 72
+      },
+      {
+        "label": "car",
+        "x": 2,
+        "y": 163,
+        "width": 157,
+        "height": 79
+      }
+    ],
+    "car_000000394510.jpg": [
+      {
+        "label": "car",
+        "x": 0,
+        "y": 0,
+        "width": 272,
+        "height": 149
+      },
+      {
+        "label": "person",
+        "x": 230,
+        "y": 51,
+        "width": 89,
+        "height": 237
+      },
+      {
+        "label": "car",
+        "x": 305,
+        "y": 0,
+        "width": 175,
+        "height": 91
+      }
+    ],
+    "car_000000212573.jpg": [
+      {
+        "label": "car",
+        "x": 363,
+        "y": 74,
+        "width": 117,
+        "height": 76
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 89,
+        "width": 126,
+        "height": 103
+      },
+      {
+        "label": "person",
+        "x": 281,
+        "y": 51,
+        "width": 62,
+        "height": 260
+      },
+      {
+        "label": "person",
+        "x": 194,
+        "y": 41,
+        "width": 96,
+        "height": 282
+      }
+    ],
+    "car_000000373353.jpg": [
+      {
+        "label": "person",
+        "x": 218,
+        "y": 222,
+        "width": 45,
+        "height": 90
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 223,
+        "width": 77,
+        "height": 66
+      },
+      {
+        "label": "car",
+        "x": 203,
+        "y": 235,
+        "width": 77,
+        "height": 58
+      }
+    ],
+    "car_000000157365.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 145,
+        "width": 93,
+        "height": 138
+      },
+      {
+        "label": "car",
+        "x": 2,
+        "y": 129,
+        "width": 81,
+        "height": 53
+      },
+      {
+        "label": "person",
+        "x": 80,
+        "y": 87,
+        "width": 94,
+        "height": 273
+      }
+    ],
+    "car_000000135410.jpg": [
+      {
+        "label": "car",
+        "x": 250,
+        "y": 187,
+        "width": 97,
+        "height": 53
+      },
+      {
+        "label": "person",
+        "x": 155,
+        "y": 147,
+        "width": 61,
+        "height": 110
+      },
+      {
+        "label": "car",
+        "x": 116,
+        "y": 166,
+        "width": 169,
+        "height": 70
+      }
+    ],
+    "car_000000369812.jpg": [
+      {
+        "label": "car",
+        "x": 342,
+        "y": 373,
+        "width": 136,
+        "height": 98
+      }
+    ],
+    "car_000000054593.jpg": [
+      {
+        "label": "person",
+        "x": 259,
+        "y": 79,
+        "width": 86,
+        "height": 176
+      },
+      {
+        "label": "person",
+        "x": 63,
+        "y": 127,
+        "width": 95,
+        "height": 124
+      },
+      {
+        "label": "person",
+        "x": 391,
+        "y": 84,
+        "width": 49,
+        "height": 97
+      },
+      {
+        "label": "person",
+        "x": 2,
+        "y": 105,
+        "width": 82,
+        "height": 142
+      },
+      {
+        "label": "person",
+        "x": 320,
+        "y": 83,
+        "width": 53,
+        "height": 92
+      },
+      {
+        "label": "car",
+        "x": 83,
+        "y": 56,
+        "width": 149,
+        "height": 81
+      },
+      {
+        "label": "car",
+        "x": 312,
+        "y": 56,
+        "width": 147,
+        "height": 66
+      }
+    ],
+    "car_000000297578.jpg": [
+      {
+        "label": "person",
+        "x": 147,
+        "y": 7,
+        "width": 167,
+        "height": 258
+      },
+      {
+        "label": "person",
+        "x": 14,
+        "y": 91,
+        "width": 61,
+        "height": 148
+      },
+      {
+        "label": "car",
+        "x": 116,
+        "y": 195,
+        "width": 53,
+        "height": 71
+      },
+      {
+        "label": "car",
+        "x": 408,
+        "y": 176,
+        "width": 51,
+        "height": 75
+      },
+      {
+        "label": "person",
+        "x": 79,
+        "y": 15,
+        "width": 87,
+        "height": 255
+      }
+    ],
+    "car_000000171382.jpg": [
+      {
+        "label": "car",
+        "x": 197,
+        "y": 138,
+        "width": 135,
+        "height": 49
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 132,
+        "width": 207,
+        "height": 76
+      },
+      {
+        "label": "person",
+        "x": 80,
+        "y": 9,
+        "width": 149,
+        "height": 184
+      },
+      {
+        "label": "person",
+        "x": 365,
+        "y": 94,
+        "width": 53,
+        "height": 139
+      }
+    ],
+    "car_000000396338.jpg": [
+      {
+        "label": "car",
+        "x": 0,
+        "y": 100,
+        "width": 218,
+        "height": 217
+      },
+      {
+        "label": "person",
+        "x": 312,
+        "y": 132,
+        "width": 47,
+        "height": 86
+      },
+      {
+        "label": "car",
+        "x": 310,
+        "y": 108,
+        "width": 170,
+        "height": 208
+      }
+    ],
+    "car_000000058539.jpg": [
+      {
+        "label": "car",
+        "x": 311,
+        "y": 102,
+        "width": 169,
+        "height": 211
+      },
+      {
+        "label": "person",
+        "x": 28,
+        "y": 13,
+        "width": 138,
+        "height": 302
+      },
+      {
+        "label": "car",
+        "x": 392,
+        "y": 32,
+        "width": 88,
+        "height": 82
+      }
+    ],
+    "car_000000169996.jpg": [
+      {
+        "label": "car",
+        "x": 159,
+        "y": 228,
+        "width": 147,
+        "height": 93
+      },
+      {
+        "label": "person",
+        "x": 128,
+        "y": 215,
+        "width": 56,
+        "height": 96
+      },
+      {
+        "label": "person",
+        "x": 303,
+        "y": 213,
+        "width": 56,
+        "height": 81
+      }
+    ],
+    "car_000000213255.jpg": [
+      {
+        "label": "car",
+        "x": 144,
+        "y": 102,
+        "width": 115,
+        "height": 63
+      },
+      {
+        "label": "person",
+        "x": 1,
+        "y": 8,
+        "width": 166,
+        "height": 465
+      }
+    ],
+    "car_000000394206.jpg": [
+      {
+        "label": "car",
+        "x": 340,
+        "y": 218,
+        "width": 140,
+        "height": 137
+      },
+      {
+        "label": "person",
+        "x": 205,
+        "y": 71,
+        "width": 66,
+        "height": 155
+      },
+      {
+        "label": "person",
+        "x": 188,
+        "y": 70,
+        "width": 42,
+        "height": 128
+      },
+      {
+        "label": "person",
+        "x": 199,
+        "y": 161,
+        "width": 70,
+        "height": 114
+      },
+      {
+        "label": "person",
+        "x": 255,
+        "y": 149,
+        "width": 77,
+        "height": 158
+      },
+      {
+        "label": "person",
+        "x": 143,
+        "y": 161,
+        "width": 75,
+        "height": 154
+      },
+      {
+        "label": "person",
+        "x": 247,
+        "y": 12,
+        "width": 103,
+        "height": 165
+      }
+    ],
+    "car_000000567640.jpg": [
+      {
+        "label": "person",
+        "x": 216,
+        "y": 33,
+        "width": 151,
+        "height": 246
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 59,
+        "width": 144,
+        "height": 226
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 61,
+        "width": 36,
+        "height": 157
+      },
+      {
+        "label": "person",
+        "x": 108,
+        "y": 56,
+        "width": 146,
+        "height": 239
+      },
+      {
+        "label": "car",
+        "x": 228,
+        "y": 45,
+        "width": 75,
+        "height": 56
+      },
+      {
+        "label": "person",
+        "x": 110,
+        "y": 44,
+        "width": 87,
+        "height": 210
+      }
+    ],
+    "car_000000139099.jpg": [
+      {
+        "label": "person",
+        "x": 189,
+        "y": 80,
+        "width": 50,
+        "height": 161
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 113,
+        "width": 158,
+        "height": 198
+      },
+      {
+        "label": "person",
+        "x": 418,
+        "y": 68,
+        "width": 42,
+        "height": 109
+      },
+      {
+        "label": "person",
+        "x": 227,
+        "y": 46,
+        "width": 182,
+        "height": 288
+      },
+      {
+        "label": "car",
+        "x": 382,
+        "y": 74,
+        "width": 96,
+        "height": 82
+      }
+    ],
+    "car_000000506707.jpg": [
+      {
+        "label": "person",
+        "x": 430,
+        "y": 88,
+        "width": 50,
+        "height": 165
+      },
+      {
+        "label": "person",
+        "x": 353,
+        "y": 83,
+        "width": 94,
+        "height": 191
+      },
+      {
+        "label": "person",
+        "x": 131,
+        "y": 130,
+        "width": 57,
+        "height": 119
+      },
+      {
+        "label": "person",
+        "x": 210,
+        "y": 63,
+        "width": 60,
+        "height": 216
+      },
+      {
+        "label": "person",
+        "x": 286,
+        "y": 94,
+        "width": 62,
+        "height": 136
+      },
+      {
+        "label": "car",
+        "x": 132,
+        "y": 115,
+        "width": 74,
+        "height": 88
+      },
+      {
+        "label": "person",
+        "x": 21,
+        "y": 83,
+        "width": 82,
+        "height": 201
+      },
+      {
+        "label": "person",
+        "x": 250,
+        "y": 97,
+        "width": 36,
+        "height": 142
+      }
+    ],
+    "car_000000463730.jpg": [
+      {
+        "label": "car",
+        "x": 384,
+        "y": 140,
+        "width": 96,
+        "height": 103
+      },
+      {
+        "label": "person",
+        "x": 114,
+        "y": 138,
+        "width": 43,
+        "height": 95
+      },
+      {
+        "label": "person",
+        "x": 98,
+        "y": 139,
+        "width": 44,
+        "height": 96
+      }
+    ],
+    "car_000000350148.jpg": [
+      {
+        "label": "person",
+        "x": 93,
+        "y": 4,
+        "width": 215,
+        "height": 275
+      },
+      {
+        "label": "person",
+        "x": 68,
+        "y": 87,
+        "width": 71,
+        "height": 172
+      },
+      {
+        "label": "person",
+        "x": 293,
+        "y": 86,
+        "width": 67,
+        "height": 94
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 85,
+        "width": 62,
+        "height": 84
+      }
+    ],
+    "car_000000309964.jpg": [
+      {
+        "label": "car",
+        "x": 407,
+        "y": 70,
+        "width": 73,
+        "height": 103
+      },
+      {
+        "label": "person",
+        "x": 68,
+        "y": 71,
+        "width": 119,
+        "height": 241
+      },
+      {
+        "label": "person",
+        "x": 256,
+        "y": 72,
+        "width": 138,
+        "height": 245
+      }
+    ],
+    "car_000000384468.jpg": [
+      {
+        "label": "person",
+        "x": 183,
+        "y": 64,
+        "width": 85,
+        "height": 135
+      },
+      {
+        "label": "person",
+        "x": 139,
+        "y": 74,
+        "width": 83,
+        "height": 120
+      },
+      {
+        "label": "person",
+        "x": 196,
+        "y": 62,
+        "width": 104,
+        "height": 138
+      },
+      {
+        "label": "person",
+        "x": 417,
+        "y": 201,
+        "width": 42,
+        "height": 127
+      },
+      {
+        "label": "car",
+        "x": 0,
+        "y": 197,
+        "width": 69,
+        "height": 80
+      }
+    ],
+    "car_000000414510.jpg": [
+      {
+        "label": "car",
+        "x": 147,
+        "y": 145,
+        "width": 139,
+        "height": 71
+      },
+      {
+        "label": "person",
+        "x": 41,
+        "y": 201,
+        "width": 60,
+        "height": 91
+      },
+      {
+        "label": "person",
+        "x": 87,
+        "y": 185,
+        "width": 65,
+        "height": 119
+      }
+    ],
+    "car_000000177934.jpg": [
+      {
+        "label": "car",
+        "x": 343,
+        "y": 118,
+        "width": 73,
+        "height": 55
+      },
+      {
+        "label": "person",
+        "x": 265,
+        "y": 116,
+        "width": 39,
+        "height": 138
+      },
+      {
+        "label": "person",
+        "x": 348,
+        "y": 113,
+        "width": 50,
+        "height": 95
+      }
+    ],
+    "car_000000296649.jpg": [
+      {
+        "label": "car",
+        "x": 321,
+        "y": 247,
+        "width": 159,
+        "height": 70
+      },
+      {
+        "label": "person",
+        "x": 242,
+        "y": 218,
+        "width": 49,
+        "height": 96
+      },
+      {
+        "label": "person",
+        "x": 1,
+        "y": 200,
+        "width": 86,
+        "height": 117
+      },
+      {
+        "label": "person",
+        "x": 318,
+        "y": 203,
+        "width": 81,
+        "height": 97
+      },
+      {
+        "label": "person",
+        "x": 371,
+        "y": 207,
+        "width": 69,
+        "height": 95
+      }
+    ],
+    "car_000000044590.jpg": [
+      {
+        "label": "person",
+        "x": 46,
+        "y": 72,
+        "width": 38,
+        "height": 72
+      },
+      {
+        "label": "car",
+        "x": 430,
+        "y": 59,
+        "width": 50,
+        "height": 42
+      }
+    ],
+    "car_000000446651.jpg": [
+      {
+        "label": "car",
+        "x": 0,
+        "y": 59,
+        "width": 168,
+        "height": 187
+      },
+      {
+        "label": "person",
+        "x": 137,
+        "y": 137,
+        "width": 107,
+        "height": 179
+      }
+    ],
+    "car_000000334555.jpg": [
+      {
+        "label": "car",
+        "x": 337,
+        "y": 137,
+        "width": 99,
+        "height": 59
+      },
+      {
+        "label": "person",
+        "x": 65,
+        "y": 96,
+        "width": 43,
+        "height": 105
+      },
+      {
+        "label": "person",
+        "x": 11,
+        "y": 101,
+        "width": 47,
+        "height": 105
+      }
+    ],
+    "car_000000449312.jpg": [
+      {
+        "label": "person",
+        "x": 41,
+        "y": 1,
+        "width": 241,
+        "height": 306
+      },
+      {
+        "label": "car",
+        "x": 228,
+        "y": 40,
+        "width": 145,
+        "height": 74
+      }
+    ],
+    "car_000000230008.jpg": [
+      {
+        "label": "car",
+        "x": 326,
+        "y": 56,
+        "width": 154,
+        "height": 178
+      },
+      {
+        "label": "person",
+        "x": 117,
+        "y": 46,
+        "width": 58,
+        "height": 217
+      }
+    ],
+    "car_000000507975.jpg": [
+      {
+        "label": "car",
+        "x": 18,
+        "y": 150,
+        "width": 434,
+        "height": 141
+      },
+      {
+        "label": "person",
+        "x": 211,
+        "y": 11,
+        "width": 73,
+        "height": 104
+      },
+      {
+        "label": "person",
+        "x": 134,
+        "y": 6,
+        "width": 112,
+        "height": 178
+      }
+    ],
+    "car_000000181542.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 98,
+        "width": 91,
+        "height": 54
+      },
+      {
+        "label": "person",
+        "x": 141,
+        "y": 98,
+        "width": 92,
+        "height": 249
+      },
+      {
+        "label": "person",
+        "x": 406,
+        "y": 110,
+        "width": 74,
+        "height": 164
+      },
+      {
+        "label": "person",
+        "x": 324,
+        "y": 87,
+        "width": 104,
+        "height": 157
+      },
+      {
+        "label": "person",
+        "x": 78,
+        "y": 83,
+        "width": 84,
+        "height": 226
+      }
+    ],
+    "car_000000196141.jpg": [
+      {
+        "label": "person",
+        "x": 186,
+        "y": 56,
+        "width": 127,
+        "height": 226
+      },
+      {
+        "label": "person",
+        "x": 340,
+        "y": 155,
+        "width": 133,
+        "height": 158
+      },
+      {
+        "label": "car",
+        "x": 351,
+        "y": 54,
+        "width": 86,
+        "height": 48
+      }
+    ],
+    "car_000000470924.jpg": [
+      {
+        "label": "car",
+        "x": 374,
+        "y": 13,
+        "width": 106,
+        "height": 33
+      },
+      {
+        "label": "person",
+        "x": 185,
+        "y": 60,
+        "width": 81,
+        "height": 103
+      },
+      {
+        "label": "person",
+        "x": 259,
+        "y": 59,
+        "width": 100,
+        "height": 162
+      },
+      {
+        "label": "person",
+        "x": 303,
+        "y": 88,
+        "width": 168,
+        "height": 272
+      },
+      {
+        "label": "person",
+        "x": 14,
+        "y": 85,
+        "width": 154,
+        "height": 248
+      }
+    ],
+    "car_000000507667.jpg": [
+      {
+        "label": "car",
+        "x": 203,
+        "y": 11,
+        "width": 140,
+        "height": 50
+      },
+      {
+        "label": "person",
+        "x": 407,
+        "y": 0,
+        "width": 59,
+        "height": 95
+      }
+    ],
+    "car_000000575243.jpg": [
+      {
+        "label": "car",
+        "x": 333,
+        "y": 93,
+        "width": 99,
+        "height": 120
+      },
+      {
+        "label": "person",
+        "x": 215,
+        "y": 131,
+        "width": 36,
+        "height": 119
+      }
+    ],
+    "car_000000517069.jpg": [
+      {
+        "label": "car",
+        "x": 313,
+        "y": 224,
+        "width": 93,
+        "height": 42
+      },
+      {
+        "label": "person",
+        "x": 389,
+        "y": 171,
+        "width": 79,
+        "height": 184
+      },
+      {
+        "label": "person",
+        "x": 156,
+        "y": 175,
+        "width": 160,
+        "height": 185
+      }
+    ],
+    "car_000000461751.jpg": [
+      {
+        "label": "car",
+        "x": 3,
+        "y": 24,
+        "width": 477,
+        "height": 263
+      },
+      {
+        "label": "person",
+        "x": 36,
+        "y": 84,
+        "width": 219,
+        "height": 274
+      },
+      {
+        "label": "person",
+        "x": 348,
+        "y": 90,
+        "width": 132,
+        "height": 337
+      }
+    ],
+    "person_000000451144.jpg": [
+      {
+        "label": "person",
+        "x": 284,
+        "y": 145,
+        "width": 55,
+        "height": 139
+      },
+      {
+        "label": "person",
+        "x": 388,
+        "y": 153,
+        "width": 54,
+        "height": 119
+      }
+    ],
+    "person_000000329456.jpg": [
+      {
+        "label": "person",
+        "x": 170,
+        "y": 16,
+        "width": 148,
+        "height": 301
+      },
+      {
+        "label": "person",
+        "x": 293,
+        "y": 2,
+        "width": 86,
+        "height": 196
+      },
+      {
+        "label": "person",
+        "x": 389,
+        "y": 9,
+        "width": 76,
+        "height": 213
+      },
+      {
+        "label": "person",
+        "x": 443,
+        "y": 58,
+        "width": 37,
+        "height": 129
+      }
+    ],
+    "person_000000475572.jpg": [
+      {
+        "label": "person",
+        "x": 281,
+        "y": 155,
+        "width": 60,
+        "height": 105
+      },
+      {
+        "label": "person",
+        "x": 323,
+        "y": 154,
+        "width": 82,
+        "height": 109
+      }
+    ],
+    "person_000000482319.jpg": [
+      {
+        "label": "person",
+        "x": 19,
+        "y": 35,
+        "width": 259,
+        "height": 320
+      }
+    ],
+    "car_000000188296.jpg": [
+      {
+        "label": "car",
+        "x": 1,
+        "y": 216,
+        "width": 88,
+        "height": 75
+      },
+      {
+        "label": "person",
+        "x": 61,
+        "y": 152,
+        "width": 119,
+        "height": 227
+      },
+      {
+        "label": "person",
+        "x": 142,
+        "y": 43,
+        "width": 130,
+        "height": 311
+      },
+      {
+        "label": "person",
+        "x": 194,
+        "y": 25,
+        "width": 89,
+        "height": 296
+      },
+      {
+        "label": "person",
+        "x": 326,
+        "y": 105,
+        "width": 127,
+        "height": 342
+      },
+      {
+        "label": "person",
+        "x": 426,
+        "y": 131,
+        "width": 54,
+        "height": 218
+      },
+      {
+        "label": "person",
+        "x": 303,
+        "y": 185,
+        "width": 57,
+        "height": 163
+      }
+    ],
+    "person_000000574297.jpg": [
+      {
+        "label": "person",
+        "x": 181,
+        "y": 58,
+        "width": 63,
+        "height": 166
+      }
+    ],
+    "person_000000050638.jpg": [
+      {
+        "label": "person",
+        "x": 258,
+        "y": 49,
+        "width": 97,
+        "height": 238
+      }
+    ],
+    "person_000000115870.jpg": [
+      {
+        "label": "person",
+        "x": 12,
+        "y": 139,
+        "width": 48,
+        "height": 85
+      },
+      {
+        "label": "person",
+        "x": 48,
+        "y": 135,
+        "width": 68,
+        "height": 87
+      },
+      {
+        "label": "person",
+        "x": 152,
+        "y": 50,
+        "width": 53,
+        "height": 220
+      }
+    ],
+    "person_000000259690.jpg": [
+      {
+        "label": "person",
+        "x": 220,
+        "y": 64,
+        "width": 103,
+        "height": 226
+      }
+    ],
+    "person_000000181303.jpg": [
+      {
+        "label": "person",
+        "x": 171,
+        "y": 61,
+        "width": 45,
+        "height": 171
+      }
+    ],
+    "person_000000204186.jpg": [
+      {
+        "label": "person",
+        "x": 118,
+        "y": 38,
+        "width": 147,
+        "height": 176
+      },
+      {
+        "label": "person",
+        "x": 203,
+        "y": 43,
+        "width": 90,
+        "height": 114
+      }
+    ],
+    "person_000000232563.jpg": [
+      {
+        "label": "person",
+        "x": 72,
+        "y": 67,
+        "width": 203,
+        "height": 399
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 210,
+        "width": 102,
+        "height": 262
+      }
+    ],
+    "person_000000359540.jpg": [
+      {
+        "label": "person",
+        "x": 114,
+        "y": 128,
+        "width": 97,
+        "height": 128
+      },
+      {
+        "label": "person",
+        "x": 320,
+        "y": 153,
+        "width": 61,
+        "height": 107
+      },
+      {
+        "label": "person",
+        "x": 257,
+        "y": 160,
+        "width": 69,
+        "height": 93
+      }
+    ],
+    "person_000000344268.jpg": [
+      {
+        "label": "person",
+        "x": 85,
+        "y": 44,
+        "width": 247,
+        "height": 331
+      }
+    ],
+    "person_000000499622.jpg": [
+      {
+        "label": "person",
+        "x": 152,
+        "y": 41,
+        "width": 121,
+        "height": 295
+      }
+    ],
+    "person_000000088970.jpg": [
+      {
+        "label": "person",
+        "x": 112,
+        "y": 126,
+        "width": 173,
+        "height": 323
+      }
+    ],
+    "person_000000184611.jpg": [
+      {
+        "label": "person",
+        "x": 78,
+        "y": 81,
+        "width": 135,
+        "height": 260
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 97,
+        "width": 45,
+        "height": 150
+      }
+    ],
+    "person_000000193245.jpg": [
+      {
+        "label": "person",
+        "x": 75,
+        "y": 170,
+        "width": 66,
+        "height": 188
+      }
+    ],
+    "person_000000233771.jpg": [
+      {
+        "label": "person",
+        "x": 347,
+        "y": 306,
+        "width": 81,
+        "height": 145
+      },
+      {
+        "label": "person",
+        "x": 407,
+        "y": 270,
+        "width": 56,
+        "height": 112
+      },
+      {
+        "label": "person",
+        "x": 286,
+        "y": 335,
+        "width": 82,
+        "height": 145
+      },
+      {
+        "label": "person",
+        "x": 172,
+        "y": 330,
+        "width": 117,
+        "height": 150
+      },
+      {
+        "label": "person",
+        "x": 64,
+        "y": 284,
+        "width": 142,
+        "height": 196
+      },
+      {
+        "label": "person",
+        "x": 405,
+        "y": 306,
+        "width": 73,
+        "height": 174
+      }
+    ],
+    "person_000000162092.jpg": [
+      {
+        "label": "person",
+        "x": 188,
+        "y": 31,
+        "width": 274,
+        "height": 449
+      },
+      {
+        "label": "person",
+        "x": 1,
+        "y": 194,
+        "width": 70,
+        "height": 286
+      },
+      {
+        "label": "person",
+        "x": 1,
+        "y": 37,
+        "width": 69,
+        "height": 131
+      },
+      {
+        "label": "person",
+        "x": 168,
+        "y": 71,
+        "width": 59,
+        "height": 99
+      }
+    ],
+    "person_000000500270.jpg": [
+      {
+        "label": "person",
+        "x": 100,
+        "y": 90,
+        "width": 42,
+        "height": 142
+      }
+    ],
+    "person_000000546475.jpg": [
+      {
+        "label": "person",
+        "x": 169,
+        "y": 80,
+        "width": 118,
+        "height": 348
+      }
+    ],
+    "person_000000345361.jpg": [
+      {
+        "label": "person",
+        "x": 264,
+        "y": 37,
+        "width": 144,
+        "height": 292
+      }
+    ],
+    "person_000000427160.jpg": [
+      {
+        "label": "person",
+        "x": 291,
+        "y": 185,
+        "width": 132,
+        "height": 193
+      },
+      {
+        "label": "person",
+        "x": 383,
+        "y": 173,
+        "width": 84,
+        "height": 184
+      },
+      {
+        "label": "person",
+        "x": 3,
+        "y": 154,
+        "width": 189,
+        "height": 224
+      }
+    ],
+    "person_000000505789.jpg": [
+      {
+        "label": "person",
+        "x": 89,
+        "y": 259,
+        "width": 55,
+        "height": 179
+      },
+      {
+        "label": "person",
+        "x": 136,
+        "y": 283,
+        "width": 83,
+        "height": 189
+      }
+    ],
+    "person_000000046463.jpg": [
+      {
+        "label": "person",
+        "x": 1,
+        "y": 39,
+        "width": 249,
+        "height": 341
+      }
+    ],
+    "person_000000062692.jpg": [
+      {
+        "label": "person",
+        "x": 77,
+        "y": 211,
+        "width": 145,
+        "height": 201
+      }
+    ],
+    "person_000000080932.jpg": [
+      {
+        "label": "person",
+        "x": 186,
+        "y": 26,
+        "width": 133,
+        "height": 263
+      }
+    ],
+    "person_000000128372.jpg": [
+      {
+        "label": "person",
+        "x": 284,
+        "y": 152,
+        "width": 50,
+        "height": 134
+      }
+    ],
+    "person_000000377486.jpg": [
+      {
+        "label": "person",
+        "x": 271,
+        "y": 10,
+        "width": 149,
+        "height": 213
+      }
+    ],
+    "person_000000292236.jpg": [
+      {
+        "label": "person",
+        "x": 98,
+        "y": 87,
+        "width": 106,
+        "height": 380
+      },
+      {
+        "label": "person",
+        "x": 24,
+        "y": 114,
+        "width": 32,
+        "height": 123
+      }
+    ],
+    "person_000000125472.jpg": [
+      {
+        "label": "person",
+        "x": 66,
+        "y": 1,
+        "width": 236,
+        "height": 374
+      }
+    ],
+    "person_000000427077.jpg": [
+      {
+        "label": "person",
+        "x": 112,
+        "y": 73,
+        "width": 150,
+        "height": 318
+      }
+    ],
+    "person_000000428562.jpg": [
+      {
+        "label": "person",
+        "x": 21,
+        "y": 2,
+        "width": 85,
+        "height": 120
+      }
+    ],
+    "person_000000474028.jpg": [
+      {
+        "label": "person",
+        "x": 306,
+        "y": 57,
+        "width": 142,
+        "height": 214
+      }
+    ],
+    "person_000000315492.jpg": [
+      {
+        "label": "person",
+        "x": 126,
+        "y": 116,
+        "width": 136,
+        "height": 245
+      }
+    ],
+    "person_000000135604.jpg": [
+      {
+        "label": "person",
+        "x": 341,
+        "y": 29,
+        "width": 75,
+        "height": 225
+      }
+    ],
+    "person_000000066231.jpg": [
+      {
+        "label": "person",
+        "x": 250,
+        "y": 103,
+        "width": 84,
+        "height": 216
+      },
+      {
+        "label": "person",
+        "x": 338,
+        "y": 118,
+        "width": 36,
+        "height": 113
+      },
+      {
+        "label": "person",
+        "x": 109,
+        "y": 109,
+        "width": 43,
+        "height": 90
+      },
+      {
+        "label": "person",
+        "x": 1,
+        "y": 148,
+        "width": 60,
+        "height": 160
+      }
+    ],
+    "person_000000173830.jpg": [
+      {
+        "label": "person",
+        "x": 140,
+        "y": 139,
+        "width": 173,
+        "height": 288
+      }
+    ],
+    "person_000000323355.jpg": [
+      {
+        "label": "person",
+        "x": 298,
+        "y": 377,
+        "width": 62,
+        "height": 102
+      }
+    ],
+    "person_000000078404.jpg": [
+      {
+        "label": "person",
+        "x": 209,
+        "y": 9,
+        "width": 180,
+        "height": 285
+      },
+      {
+        "label": "person",
+        "x": 160,
+        "y": 2,
+        "width": 109,
+        "height": 292
+      },
+      {
+        "label": "person",
+        "x": 124,
+        "y": 14,
+        "width": 75,
+        "height": 123
+      }
+    ],
+    "person_000000143556.jpg": [
+      {
+        "label": "person",
+        "x": 11,
+        "y": 174,
+        "width": 168,
+        "height": 217
+      },
+      {
+        "label": "person",
+        "x": 283,
+        "y": 174,
+        "width": 71,
+        "height": 182
+      }
+    ],
+    "person_000000007281.jpg": [
+      {
+        "label": "person",
+        "x": 259,
+        "y": 100,
+        "width": 96,
+        "height": 125
+      }
+    ],
+    "person_000000281414.jpg": [
+      {
+        "label": "person",
+        "x": 48,
+        "y": 81,
+        "width": 189,
+        "height": 354
+      }
+    ],
+    "person_000000284445.jpg": [
+      {
+        "label": "person",
+        "x": 125,
+        "y": 230,
+        "width": 101,
+        "height": 215
+      },
+      {
+        "label": "person",
+        "x": 345,
+        "y": 238,
+        "width": 51,
+        "height": 152
+      },
+      {
+        "label": "person",
+        "x": 215,
+        "y": 245,
+        "width": 52,
+        "height": 151
+      },
+      {
+        "label": "person",
+        "x": 264,
+        "y": 236,
+        "width": 50,
+        "height": 160
+      },
+      {
+        "label": "person",
+        "x": 407,
+        "y": 247,
+        "width": 41,
+        "height": 137
+      }
+    ],
+    "person_000000064462.jpg": [
+      {
+        "label": "person",
+        "x": 165,
+        "y": 1,
+        "width": 149,
+        "height": 307
+      }
+    ],
+    "person_000000378873.jpg": [
+      {
+        "label": "person",
+        "x": 27,
+        "y": 0,
+        "width": 48,
+        "height": 82
+      }
+    ],
+    "person_000000431545.jpg": [
+      {
+        "label": "person",
+        "x": 137,
+        "y": 78,
+        "width": 91,
+        "height": 201
+      },
+      {
+        "label": "person",
+        "x": 268,
+        "y": 0,
+        "width": 47,
+        "height": 88
+      }
+    ],
+    "person_000000057150.jpg": [
+      {
+        "label": "person",
+        "x": 110,
+        "y": 66,
+        "width": 36,
+        "height": 128
+      },
+      {
+        "label": "person",
+        "x": 127,
+        "y": 6,
+        "width": 30,
+        "height": 82
+      },
+      {
+        "label": "person",
+        "x": 176,
+        "y": 22,
+        "width": 56,
+        "height": 127
+      },
+      {
+        "label": "person",
+        "x": 47,
+        "y": 28,
+        "width": 29,
+        "height": 92
+      },
+      {
+        "label": "person",
+        "x": 15,
+        "y": 41,
+        "width": 50,
+        "height": 130
+      },
+      {
+        "label": "person",
+        "x": 80,
+        "y": 32,
+        "width": 31,
+        "height": 75
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 28,
+        "width": 28,
+        "height": 100
+      },
+      {
+        "label": "person",
+        "x": 37,
+        "y": 86,
+        "width": 89,
+        "height": 183
+      }
+    ],
+    "person_000000412894.jpg": [
+      {
+        "label": "person",
+        "x": 270,
+        "y": 356,
+        "width": 44,
+        "height": 98
+      }
+    ],
+    "person_000000461009.jpg": [
+      {
+        "label": "person",
+        "x": 375,
+        "y": 85,
+        "width": 51,
+        "height": 156
+      },
+      {
+        "label": "person",
+        "x": 421,
+        "y": 62,
+        "width": 59,
+        "height": 208
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 114,
+        "width": 96,
+        "height": 137
+      },
+      {
+        "label": "person",
+        "x": 271,
+        "y": 112,
+        "width": 78,
+        "height": 105
+      }
+    ],
+    "person_000000283268.jpg": [
+      {
+        "label": "person",
+        "x": 235,
+        "y": 0,
+        "width": 172,
+        "height": 294
+      }
+    ],
+    "person_000000236308.jpg": [
+      {
+        "label": "person",
+        "x": 37,
+        "y": 112,
+        "width": 42,
+        "height": 97
+      }
+    ],
+    "person_000000328337.jpg": [
+      {
+        "label": "person",
+        "x": 53,
+        "y": 27,
+        "width": 240,
+        "height": 289
+      }
+    ],
+    "person_000000557672.jpg": [
+      {
+        "label": "person",
+        "x": 159,
+        "y": 29,
+        "width": 236,
+        "height": 293
+      },
+      {
+        "label": "person",
+        "x": 148,
+        "y": 31,
+        "width": 64,
+        "height": 81
+      },
+      {
+        "label": "person",
+        "x": 363,
+        "y": 147,
+        "width": 71,
+        "height": 155
+      }
+    ],
+    "person_000000553776.jpg": [
+      {
+        "label": "person",
+        "x": 164,
+        "y": 102,
+        "width": 153,
+        "height": 234
+      }
+    ],
+    "person_000000001000.jpg": [
+      {
+        "label": "person",
+        "x": 86,
+        "y": 114,
+        "width": 62,
+        "height": 171
+      },
+      {
+        "label": "person",
+        "x": 199,
+        "y": 72,
+        "width": 67,
+        "height": 237
+      },
+      {
+        "label": "person",
+        "x": 157,
+        "y": 131,
+        "width": 75,
+        "height": 187
+      },
+      {
+        "label": "person",
+        "x": 379,
+        "y": 144,
+        "width": 101,
+        "height": 216
+      },
+      {
+        "label": "person",
+        "x": 308,
+        "y": 156,
+        "width": 86,
+        "height": 204
+      },
+      {
+        "label": "person",
+        "x": 286,
+        "y": 120,
+        "width": 66,
+        "height": 239
+      },
+      {
+        "label": "person",
+        "x": 248,
+        "y": 116,
+        "width": 62,
+        "height": 235
+      },
+      {
+        "label": "person",
+        "x": 308,
+        "y": 80,
+        "width": 66,
+        "height": 91
+      },
+      {
+        "label": "person",
+        "x": 138,
+        "y": 91,
+        "width": 72,
+        "height": 205
+      },
+      {
+        "label": "person",
+        "x": 39,
+        "y": 139,
+        "width": 44,
+        "height": 159
+      }
+    ],
+    "person_000000308394.jpg": [
+      {
+        "label": "person",
+        "x": 57,
+        "y": 124,
+        "width": 110,
+        "height": 192
+      }
+    ],
+    "person_000000459662.jpg": [
+      {
+        "label": "person",
+        "x": 249,
+        "y": 49,
+        "width": 231,
+        "height": 310
+      }
+    ],
+    "person_000000153669.jpg": [
+      {
+        "label": "person",
+        "x": 256,
+        "y": 41,
+        "width": 162,
+        "height": 262
+      },
+      {
+        "label": "person",
+        "x": 82,
+        "y": 96,
+        "width": 57,
+        "height": 129
+      },
+      {
+        "label": "person",
+        "x": 38,
+        "y": 89,
+        "width": 52,
+        "height": 137
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 95,
+        "width": 59,
+        "height": 130
+      },
+      {
+        "label": "person",
+        "x": 210,
+        "y": 77,
+        "width": 62,
+        "height": 150
+      }
+    ],
+    "person_000000080153.jpg": [
+      {
+        "label": "person",
+        "x": 141,
+        "y": 96,
+        "width": 88,
+        "height": 216
+      }
+    ],
+    "person_000000275749.jpg": [
+      {
+        "label": "person",
+        "x": 300,
+        "y": 120,
+        "width": 84,
+        "height": 218
+      },
+      {
+        "label": "person",
+        "x": 259,
+        "y": 185,
+        "width": 57,
+        "height": 140
+      },
+      {
+        "label": "person",
+        "x": 58,
+        "y": 93,
+        "width": 89,
+        "height": 137
+      },
+      {
+        "label": "person",
+        "x": 120,
+        "y": 90,
+        "width": 93,
+        "height": 194
+      },
+      {
+        "label": "person",
+        "x": 160,
+        "y": 91,
+        "width": 58,
+        "height": 138
+      }
+    ],
+    "person_000000533145.jpg": [
+      {
+        "label": "person",
+        "x": 0,
+        "y": 0,
+        "width": 186,
+        "height": 279
+      }
+    ],
+    "person_000000186449.jpg": [
+      {
+        "label": "person",
+        "x": 88,
+        "y": 135,
+        "width": 197,
+        "height": 319
+      },
+      {
+        "label": "person",
+        "x": 279,
+        "y": 26,
+        "width": 48,
+        "height": 124
+      },
+      {
+        "label": "person",
+        "x": 238,
+        "y": 9,
+        "width": 46,
+        "height": 96
+      },
+      {
+        "label": "person",
+        "x": 161,
+        "y": 10,
+        "width": 67,
+        "height": 114
+      },
+      {
+        "label": "person",
+        "x": 47,
+        "y": 0,
+        "width": 135,
+        "height": 176
+      }
+    ],
+    "person_000000520264.jpg": [
+      {
+        "label": "person",
+        "x": 243,
+        "y": 149,
+        "width": 84,
+        "height": 211
+      },
+      {
+        "label": "person",
+        "x": 249,
+        "y": 126,
+        "width": 170,
+        "height": 234
+      }
+    ],
+    "person_000000520832.jpg": [
+      {
+        "label": "person",
+        "x": 181,
+        "y": 167,
+        "width": 102,
+        "height": 166
+      }
+    ],
+    "person_000000140556.jpg": [
+      {
+        "label": "person",
+        "x": 101,
+        "y": 4,
+        "width": 153,
+        "height": 333
+      },
+      {
+        "label": "person",
+        "x": 350,
+        "y": 12,
+        "width": 115,
+        "height": 326
+      },
+      {
+        "label": "person",
+        "x": 42,
+        "y": 53,
+        "width": 87,
+        "height": 284
+      },
+      {
+        "label": "person",
+        "x": 213,
+        "y": 56,
+        "width": 64,
+        "height": 179
+      }
+    ],
+    "person_000000447611.jpg": [
+      {
+        "label": "person",
+        "x": 313,
+        "y": 1,
+        "width": 167,
+        "height": 207
+      }
+    ],
+    "person_000000399462.jpg": [
+      {
+        "label": "person",
+        "x": 81,
+        "y": 36,
+        "width": 198,
+        "height": 269
+      },
+      {
+        "label": "person",
+        "x": 20,
+        "y": 0,
+        "width": 41,
+        "height": 83
+      }
+    ],
+    "person_000000123480.jpg": [
+      {
+        "label": "person",
+        "x": 82,
+        "y": 84,
+        "width": 215,
+        "height": 262
+      }
+    ],
+    "person_000000529122.jpg": [
+      {
+        "label": "person",
+        "x": 233,
+        "y": 75,
+        "width": 66,
+        "height": 77
+      },
+      {
+        "label": "person",
+        "x": 28,
+        "y": 18,
+        "width": 129,
+        "height": 247
+      }
+    ],
+    "person_000000481390.jpg": [
+      {
+        "label": "person",
+        "x": 256,
+        "y": 151,
+        "width": 72,
+        "height": 105
+      },
+      {
+        "label": "person",
+        "x": 25,
+        "y": 227,
+        "width": 58,
+        "height": 127
+      },
+      {
+        "label": "person",
+        "x": 211,
+        "y": 201,
+        "width": 96,
+        "height": 136
+      },
+      {
+        "label": "person",
+        "x": 405,
+        "y": 150,
+        "width": 55,
+        "height": 127
+      },
+      {
+        "label": "person",
+        "x": 330,
+        "y": 88,
+        "width": 65,
+        "height": 108
+      },
+      {
+        "label": "person",
+        "x": 20,
+        "y": 26,
+        "width": 50,
+        "height": 121
+      },
+      {
+        "label": "person",
+        "x": 48,
+        "y": 3,
+        "width": 48,
+        "height": 100
+      }
+    ],
+    "person_000000570834.jpg": [
+      {
+        "label": "person",
+        "x": 138,
+        "y": 124,
+        "width": 52,
+        "height": 139
+      }
+    ],
+    "person_000000069213.jpg": [
+      {
+        "label": "person",
+        "x": 207,
+        "y": 7,
+        "width": 184,
+        "height": 300
+      },
+      {
+        "label": "person",
+        "x": 50,
+        "y": 13,
+        "width": 161,
+        "height": 290
+      }
+    ],
+    "person_000000179898.jpg": [
+      {
+        "label": "person",
+        "x": 324,
+        "y": 110,
+        "width": 64,
+        "height": 111
+      },
+      {
+        "label": "person",
+        "x": 270,
+        "y": 88,
+        "width": 68,
+        "height": 81
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 151,
+        "width": 95,
+        "height": 191
+      },
+      {
+        "label": "person",
+        "x": 355,
+        "y": 137,
+        "width": 125,
+        "height": 152
+      },
+      {
+        "label": "person",
+        "x": 374,
+        "y": 223,
+        "width": 104,
+        "height": 137
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 248,
+        "width": 46,
+        "height": 108
+      },
+      {
+        "label": "person",
+        "x": 70,
+        "y": 15,
+        "width": 292,
+        "height": 345
+      }
+    ],
+    "person_000000158945.jpg": [
+      {
+        "label": "person",
+        "x": 73,
+        "y": 32,
+        "width": 45,
+        "height": 138
+      }
+    ],
+    "person_000000457884.jpg": [
+      {
+        "label": "person",
+        "x": 392,
+        "y": 97,
+        "width": 68,
+        "height": 136
+      },
+      {
+        "label": "person",
+        "x": 207,
+        "y": 88,
+        "width": 96,
+        "height": 201
+      }
+    ],
+    "person_000000018491.jpg": [
+      {
+        "label": "person",
+        "x": 248,
+        "y": 52,
+        "width": 46,
+        "height": 103
+      },
+      {
+        "label": "person",
+        "x": 206,
+        "y": 52,
+        "width": 42,
+        "height": 111
+      }
+    ],
+    "person_000000161032.jpg": [
+      {
+        "label": "person",
+        "x": 265,
+        "y": 151,
+        "width": 129,
+        "height": 149
+      }
+    ],
+    "person_000000406129.jpg": [
+      {
+        "label": "person",
+        "x": 123,
+        "y": 116,
+        "width": 150,
+        "height": 328
+      }
+    ],
+    "person_000000366884.jpg": [
+      {
+        "label": "person",
+        "x": 314,
+        "y": 133,
+        "width": 57,
+        "height": 82
+      }
+    ],
+    "person_000000432898.jpg": [
+      {
+        "label": "person",
+        "x": 333,
+        "y": 256,
+        "width": 88,
+        "height": 207
+      }
+    ],
+    "person_000000347265.jpg": [
+      {
+        "label": "person",
+        "x": 139,
+        "y": 248,
+        "width": 53,
+        "height": 106
+      }
+    ],
+    "person_000000181421.jpg": [
+      {
+        "label": "person",
+        "x": 254,
+        "y": 114,
+        "width": 65,
+        "height": 83
+      }
+    ],
+    "person_000000182923.jpg": [
+      {
+        "label": "person",
+        "x": 38,
+        "y": 39,
+        "width": 224,
+        "height": 378
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 79,
+        "width": 68,
+        "height": 123
+      },
+      {
+        "label": "person",
+        "x": 306,
+        "y": 40,
+        "width": 52,
+        "height": 86
+      },
+      {
+        "label": "person",
+        "x": 263,
+        "y": 101,
+        "width": 78,
+        "height": 138
+      }
+    ],
+    "person_000000206838.jpg": [
+      {
+        "label": "person",
+        "x": 148,
+        "y": 69,
+        "width": 71,
+        "height": 183
+      },
+      {
+        "label": "person",
+        "x": 252,
+        "y": 71,
+        "width": 97,
+        "height": 208
+      }
+    ],
+    "person_000000442161.jpg": [
+      {
+        "label": "person",
+        "x": 0,
+        "y": 48,
+        "width": 225,
+        "height": 312
+      },
+      {
+        "label": "person",
+        "x": 300,
+        "y": 73,
+        "width": 154,
+        "height": 283
+      },
+      {
+        "label": "person",
+        "x": 162,
+        "y": 56,
+        "width": 152,
+        "height": 299
+      },
+      {
+        "label": "person",
+        "x": 419,
+        "y": 98,
+        "width": 61,
+        "height": 99
+      }
+    ],
+    "person_000000001353.jpg": [
+      {
+        "label": "person",
+        "x": 206,
+        "y": 148,
+        "width": 64,
+        "height": 124
+      },
+      {
+        "label": "person",
+        "x": 133,
+        "y": 190,
+        "width": 123,
+        "height": 177
+      },
+      {
+        "label": "person",
+        "x": 60,
+        "y": 205,
+        "width": 112,
+        "height": 137
+      }
+    ],
+    "person_000000361919.jpg": [
+      {
+        "label": "person",
+        "x": 346,
+        "y": 234,
+        "width": 56,
+        "height": 85
+      }
+    ],
+    "person_000000228214.jpg": [
+      {
+        "label": "person",
+        "x": 216,
+        "y": 357,
+        "width": 89,
+        "height": 123
+      }
+    ],
+    "person_000000033104.jpg": [
+      {
+        "label": "person",
+        "x": 23,
+        "y": 26,
+        "width": 182,
+        "height": 418
+      },
+      {
+        "label": "person",
+        "x": 142,
+        "y": 35,
+        "width": 223,
+        "height": 422
+      },
+      {
+        "label": "person",
+        "x": 278,
+        "y": 20,
+        "width": 103,
+        "height": 154
+      },
+      {
+        "label": "person",
+        "x": 347,
+        "y": 0,
+        "width": 64,
+        "height": 94
+      }
+    ],
+    "person_000000054164.jpg": [
+      {
+        "label": "person",
+        "x": 137,
+        "y": 79,
+        "width": 111,
+        "height": 179
+      }
+    ],
+    "person_000000435208.jpg": [
+      {
+        "label": "person",
+        "x": 13,
+        "y": 230,
+        "width": 101,
+        "height": 147
+      },
+      {
+        "label": "person",
+        "x": 164,
+        "y": 65,
+        "width": 54,
+        "height": 82
+      }
+    ],
+    "person_000000388056.jpg": [
+      {
+        "label": "person",
+        "x": 77,
+        "y": 66,
+        "width": 143,
+        "height": 235
+      },
+      {
+        "label": "person",
+        "x": 228,
+        "y": 0,
+        "width": 56,
+        "height": 80
+      },
+      {
+        "label": "person",
+        "x": 378,
+        "y": 91,
+        "width": 102,
+        "height": 198
+      },
+      {
+        "label": "person",
+        "x": 350,
+        "y": 0,
+        "width": 65,
+        "height": 90
+      },
+      {
+        "label": "person",
+        "x": 412,
+        "y": 0,
+        "width": 58,
+        "height": 100
+      },
+      {
+        "label": "person",
+        "x": 292,
+        "y": 1,
+        "width": 64,
+        "height": 85
+      }
+    ],
+    "person_000000088848.jpg": [
+      {
+        "label": "person",
+        "x": 108,
+        "y": 273,
+        "width": 67,
+        "height": 195
+      },
+      {
+        "label": "person",
+        "x": 389,
+        "y": 353,
+        "width": 55,
+        "height": 109
+      }
+    ],
+    "person_000000569972.jpg": [
+      {
+        "label": "person",
+        "x": 70,
+        "y": 169,
+        "width": 85,
+        "height": 106
+      }
+    ],
+    "person_000000039551.jpg": [
+      {
+        "label": "person",
+        "x": 89,
+        "y": 40,
+        "width": 147,
+        "height": 213
+      }
+    ],
+    "person_000000249180.jpg": [
+      {
+        "label": "person",
+        "x": 105,
+        "y": 158,
+        "width": 46,
+        "height": 153
+      }
+    ],
+    "person_000000559348.jpg": [
+      {
+        "label": "person",
+        "x": 26,
+        "y": 200,
+        "width": 89,
+        "height": 143
+      }
+    ],
+    "person_000000248616.jpg": [
+      {
+        "label": "person",
+        "x": 137,
+        "y": 54,
+        "width": 99,
+        "height": 228
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 53,
+        "width": 138,
+        "height": 246
+      },
+      {
+        "label": "person",
+        "x": 278,
+        "y": 63,
+        "width": 162,
+        "height": 196
+      }
+    ],
+    "person_000000492937.jpg": [
+      {
+        "label": "person",
+        "x": 279,
+        "y": 19,
+        "width": 76,
+        "height": 249
+      }
+    ],
+    "person_000000037988.jpg": [
+      {
+        "label": "person",
+        "x": 229,
+        "y": 107,
+        "width": 75,
+        "height": 232
+      },
+      {
+        "label": "person",
+        "x": 109,
+        "y": 2,
+        "width": 68,
+        "height": 85
+      }
+    ],
+    "person_000000424521.jpg": [
+      {
+        "label": "person",
+        "x": 44,
+        "y": 134,
+        "width": 129,
+        "height": 156
+      }
+    ],
+    "person_000000279730.jpg": [
+      {
+        "label": "person",
+        "x": 0,
+        "y": 1,
+        "width": 93,
+        "height": 136
+      },
+      {
+        "label": "person",
+        "x": 394,
+        "y": 97,
+        "width": 86,
+        "height": 137
+      }
+    ],
+    "person_000000240049.jpg": [
+      {
+        "label": "person",
+        "x": 141,
+        "y": 131,
+        "width": 178,
+        "height": 343
+      },
+      {
+        "label": "person",
+        "x": 134,
+        "y": 140,
+        "width": 91,
+        "height": 254
+      }
+    ],
+    "person_000000319369.jpg": [
+      {
+        "label": "person",
+        "x": 359,
+        "y": 154,
+        "width": 50,
+        "height": 91
+      },
+      {
+        "label": "person",
+        "x": 204,
+        "y": 156,
+        "width": 53,
+        "height": 122
+      },
+      {
+        "label": "person",
+        "x": 255,
+        "y": 160,
+        "width": 32,
+        "height": 121
+      }
+    ],
+    "person_000000386912.jpg": [
+      {
+        "label": "person",
+        "x": 158,
+        "y": 107,
+        "width": 165,
+        "height": 207
+      }
+    ],
+    "person_000000444142.jpg": [
+      {
+        "label": "person",
+        "x": 63,
+        "y": 26,
+        "width": 138,
+        "height": 415
+      }
+    ],
+    "person_000000353051.jpg": [
+      {
+        "label": "person",
+        "x": 97,
+        "y": 93,
+        "width": 110,
+        "height": 212
+      }
+    ],
+    "person_000000404839.jpg": [
+      {
+        "label": "person",
+        "x": 1,
+        "y": 87,
+        "width": 171,
+        "height": 386
+      }
+    ],
+    "person_000000451084.jpg": [
+      {
+        "label": "person",
+        "x": 126,
+        "y": 91,
+        "width": 111,
+        "height": 193
+      }
+    ],
+    "person_000000371529.jpg": [
+      {
+        "label": "person",
+        "x": 25,
+        "y": 39,
+        "width": 232,
+        "height": 392
+      }
+    ],
+    "person_000000036936.jpg": [
+      {
+        "label": "person",
+        "x": 257,
+        "y": 30,
+        "width": 180,
+        "height": 223
+      }
+    ],
+    "person_000000322163.jpg": [
+      {
+        "label": "person",
+        "x": 200,
+        "y": 45,
+        "width": 105,
+        "height": 195
+      },
+      {
+        "label": "person",
+        "x": 15,
+        "y": 49,
+        "width": 171,
+        "height": 261
+      }
+    ],
+    "person_000000048396.jpg": [
+      {
+        "label": "person",
+        "x": 94,
+        "y": 1,
+        "width": 175,
+        "height": 315
+      },
+      {
+        "label": "person",
+        "x": 304,
+        "y": 38,
+        "width": 147,
+        "height": 247
+      }
+    ],
+    "person_000000015956.jpg": [
+      {
+        "label": "person",
+        "x": 274,
+        "y": 104,
+        "width": 61,
+        "height": 149
+      }
+    ],
+    "person_000000217285.jpg": [
+      {
+        "label": "person",
+        "x": 196,
+        "y": 122,
+        "width": 81,
+        "height": 189
+      },
+      {
+        "label": "person",
+        "x": 383,
+        "y": 126,
+        "width": 55,
+        "height": 194
+      },
+      {
+        "label": "person",
+        "x": 282,
+        "y": 158,
+        "width": 74,
+        "height": 159
+      }
+    ],
+    "person_000000224807.jpg": [
+      {
+        "label": "person",
+        "x": 151,
+        "y": 43,
+        "width": 74,
+        "height": 89
+      },
+      {
+        "label": "person",
+        "x": 235,
+        "y": 44,
+        "width": 80,
+        "height": 99
+      },
+      {
+        "label": "person",
+        "x": 297,
+        "y": 53,
+        "width": 73,
+        "height": 124
+      },
+      {
+        "label": "person",
+        "x": 224,
+        "y": 77,
+        "width": 209,
+        "height": 244
+      },
+      {
+        "label": "person",
+        "x": 12,
+        "y": 36,
+        "width": 60,
+        "height": 120
+      },
+      {
+        "label": "person",
+        "x": 428,
+        "y": 59,
+        "width": 52,
+        "height": 101
+      },
+      {
+        "label": "person",
+        "x": 384,
+        "y": 68,
+        "width": 76,
+        "height": 185
+      }
+    ],
+    "person_000000069224.jpg": [
+      {
+        "label": "person",
+        "x": 189,
+        "y": 32,
+        "width": 128,
+        "height": 228
+      },
+      {
+        "label": "person",
+        "x": 47,
+        "y": 96,
+        "width": 181,
+        "height": 264
+      }
+    ],
+    "person_000000312421.jpg": [
+      {
+        "label": "person",
+        "x": 372,
+        "y": 91,
+        "width": 68,
+        "height": 105
+      }
+    ],
+    "person_000000096825.jpg": [
+      {
+        "label": "person",
+        "x": 217,
+        "y": 180,
+        "width": 49,
+        "height": 123
+      }
+    ],
+    "person_000000369503.jpg": [
+      {
+        "label": "person",
+        "x": 376,
+        "y": 0,
+        "width": 104,
+        "height": 360
+      }
+    ],
+    "person_000000025386.jpg": [
+      {
+        "label": "person",
+        "x": 122,
+        "y": 90,
+        "width": 142,
+        "height": 262
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 82,
+        "width": 222,
+        "height": 398
+      }
+    ],
+    "person_000000420916.jpg": [
+      {
+        "label": "person",
+        "x": 396,
+        "y": 131,
+        "width": 64,
+        "height": 106
+      },
+      {
+        "label": "person",
+        "x": 334,
+        "y": 141,
+        "width": 70,
+        "height": 110
+      }
+    ],
+    "person_000000146457.jpg": [
+      {
+        "label": "person",
+        "x": 0,
+        "y": 0,
+        "width": 198,
+        "height": 272
+      },
+      {
+        "label": "person",
+        "x": 133,
+        "y": 0,
+        "width": 118,
+        "height": 198
+      }
+    ],
+    "person_000000263425.jpg": [
+      {
+        "label": "person",
+        "x": 138,
+        "y": 76,
+        "width": 75,
+        "height": 87
+      },
+      {
+        "label": "person",
+        "x": 292,
+        "y": 29,
+        "width": 71,
+        "height": 110
+      }
+    ],
+    "person_000000032887.jpg": [
+      {
+        "label": "person",
+        "x": 280,
+        "y": 89,
+        "width": 94,
+        "height": 259
+      },
+      {
+        "label": "person",
+        "x": 73,
+        "y": 36,
+        "width": 47,
+        "height": 110
+      }
+    ],
+    "person_000000030504.jpg": [
+      {
+        "label": "person",
+        "x": 142,
+        "y": 82,
+        "width": 154,
+        "height": 286
+      }
+    ],
+    "person_000000530061.jpg": [
+      {
+        "label": "person",
+        "x": 0,
+        "y": 101,
+        "width": 71,
+        "height": 98
+      }
+    ],
+    "person_000000046252.jpg": [
+      {
+        "label": "person",
+        "x": 108,
+        "y": 132,
+        "width": 99,
+        "height": 139
+      },
+      {
+        "label": "person",
+        "x": 353,
+        "y": 131,
+        "width": 45,
+        "height": 155
+      },
+      {
+        "label": "person",
+        "x": 252,
+        "y": 176,
+        "width": 66,
+        "height": 108
+      }
+    ],
+    "person_000000504389.jpg": [
+      {
+        "label": "person",
+        "x": 383,
+        "y": 71,
+        "width": 64,
+        "height": 159
+      },
+      {
+        "label": "person",
+        "x": 41,
+        "y": 88,
+        "width": 59,
+        "height": 108
+      }
+    ],
+    "person_000000300341.jpg": [
+      {
+        "label": "person",
+        "x": 35,
+        "y": 61,
+        "width": 155,
+        "height": 255
+      },
+      {
+        "label": "person",
+        "x": 301,
+        "y": 1,
+        "width": 150,
+        "height": 319
+      }
+    ],
+    "person_000000457559.jpg": [
+      {
+        "label": "person",
+        "x": 75,
+        "y": 42,
+        "width": 188,
+        "height": 249
+      },
+      {
+        "label": "person",
+        "x": 272,
+        "y": 36,
+        "width": 108,
+        "height": 248
+      },
+      {
+        "label": "person",
+        "x": 404,
+        "y": 33,
+        "width": 76,
+        "height": 213
+      },
+      {
+        "label": "person",
+        "x": 431,
+        "y": 35,
+        "width": 48,
+        "height": 159
+      }
+    ],
+    "person_000000089078.jpg": [
+      {
+        "label": "person",
+        "x": 110,
+        "y": 11,
+        "width": 166,
+        "height": 430
+      }
+    ],
+    "person_000000350019.jpg": [
+      {
+        "label": "person",
+        "x": 94,
+        "y": 29,
+        "width": 132,
+        "height": 171
+      }
+    ],
+    "person_000000201646.jpg": [
+      {
+        "label": "person",
+        "x": 1,
+        "y": 1,
+        "width": 216,
+        "height": 319
+      }
+    ],
+    "person_000000515579.jpg": [
+      {
+        "label": "person",
+        "x": 9,
+        "y": 23,
+        "width": 218,
+        "height": 292
+      }
+    ],
+    "person_000000259640.jpg": [
+      {
+        "label": "person",
+        "x": 298,
+        "y": 153,
+        "width": 84,
+        "height": 166
+      }
+    ],
+    "person_000000097278.jpg": [
+      {
+        "label": "person",
+        "x": 64,
+        "y": 58,
+        "width": 184,
+        "height": 374
+      }
+    ],
+    "person_000000210299.jpg": [
+      {
+        "label": "person",
+        "x": 95,
+        "y": 93,
+        "width": 96,
+        "height": 151
+      }
+    ],
+    "person_000000389316.jpg": [
+      {
+        "label": "person",
+        "x": 401,
+        "y": 42,
+        "width": 67,
+        "height": 162
+      }
+    ],
+    "person_000000360137.jpg": [
+      {
+        "label": "person",
+        "x": 305,
+        "y": 257,
+        "width": 175,
+        "height": 223
+      }
+    ],
+    "person_000000096427.jpg": [
+      {
+        "label": "person",
+        "x": 182,
+        "y": 69,
+        "width": 116,
+        "height": 251
+      },
+      {
+        "label": "person",
+        "x": 222,
+        "y": 0,
+        "width": 42,
+        "height": 103
+      }
+    ],
+    "person_000000560474.jpg": [
+      {
+        "label": "person",
+        "x": 194,
+        "y": 197,
+        "width": 70,
+        "height": 96
+      }
+    ],
+    "person_000000266981.jpg": [
+      {
+        "label": "person",
+        "x": 255,
+        "y": 284,
+        "width": 55,
+        "height": 154
+      },
+      {
+        "label": "person",
+        "x": 138,
+        "y": 311,
+        "width": 77,
+        "height": 118
+      }
+    ],
+    "person_000000336053.jpg": [
+      {
+        "label": "person",
+        "x": 330,
+        "y": 40,
+        "width": 150,
+        "height": 275
+      },
+      {
+        "label": "person",
+        "x": 0,
+        "y": 0,
+        "width": 60,
+        "height": 95
+      }
+    ],
+    "person_000000565045.jpg": [
+      {
+        "label": "person",
+        "x": 249,
+        "y": 342,
+        "width": 71,
+        "height": 136
+      }
+    ],
+    "person_000000411938.jpg": [
+      {
+        "label": "person",
+        "x": 198,
+        "y": 117,
+        "width": 116,
+        "height": 199
+      },
+      {
+        "label": "person",
+        "x": 126,
+        "y": 207,
+        "width": 72,
+        "height": 110
+      },
+      {
+        "label": "person",
+        "x": 291,
+        "y": 106,
+        "width": 103,
+        "height": 208
+      },
+      {
+        "label": "person",
+        "x": 117,
+        "y": 98,
+        "width": 67,
+        "height": 131
+      }
+    ],
+    "person_000000357978.jpg": [
+      {
+        "label": "person",
+        "x": 233,
+        "y": 118,
+        "width": 82,
+        "height": 238
+      },
+      {
+        "label": "person",
+        "x": 93,
+        "y": 103,
+        "width": 60,
+        "height": 171
+      },
+      {
+        "label": "person",
+        "x": 147,
+        "y": 100,
+        "width": 100,
+        "height": 260
+      }
+    ],
+    "person_000000100624.jpg": [
+      {
+        "label": "person",
+        "x": 243,
+        "y": 81,
+        "width": 44,
+        "height": 100
+      },
+      {
+        "label": "person",
+        "x": 24,
+        "y": 39,
+        "width": 217,
+        "height": 277
+      },
+      {
+        "label": "person",
+        "x": 198,
+        "y": 63,
+        "width": 45,
+        "height": 122
+      }
+    ],
+    "person_000000000139.jpg": [
+      {
+        "label": "person",
+        "x": 310,
+        "y": 118,
+        "width": 40,
+        "height": 104
+      }
+    ],
+    "person_000000229948.jpg": [
+      {
+        "label": "person",
+        "x": 151,
+        "y": 84,
+        "width": 65,
+        "height": 101
+      }
+    ],
+    "person_000000150224.jpg": [
+      {
+        "label": "person",
+        "x": 154,
+        "y": 217,
+        "width": 64,
+        "height": 86
+      },
+      {
+        "label": "person",
+        "x": 260,
+        "y": 160,
+        "width": 59,
+        "height": 140
+      },
+      {
+        "label": "person",
+        "x": 284,
+        "y": 212,
+        "width": 74,
+        "height": 101
+      }
+    ],
+    "person_000000205324.jpg": [
+      {
+        "label": "person",
+        "x": 39,
+        "y": 0,
+        "width": 103,
+        "height": 208
+      }
+    ],
+    "person_000000295478.jpg": [
+      {
+        "label": "person",
+        "x": 114,
+        "y": 27,
+        "width": 147,
+        "height": 434
+      }
+    ],
+    "person_000000343496.jpg": [
+      {
+        "label": "person",
+        "x": 42,
+        "y": 153,
+        "width": 42,
+        "height": 90
+      }
+    ],
+    "person_000000069356.jpg": [
+      {
+        "label": "person",
+        "x": 56,
+        "y": 83,
+        "width": 79,
+        "height": 284
+      },
+      {
+        "label": "person",
+        "x": 313,
+        "y": 99,
+        "width": 83,
+        "height": 246
+      },
+      {
+        "label": "person",
+        "x": 426,
+        "y": 85,
+        "width": 46,
+        "height": 199
+      }
+    ],
+    "person_000000456303.jpg": [
+      {
+        "label": "person",
+        "x": 70,
+        "y": 63,
+        "width": 131,
+        "height": 175
+      },
+      {
+        "label": "person",
+        "x": 109,
+        "y": 295,
+        "width": 62,
+        "height": 83
+      }
+    ],
+    "person_000000412286.jpg": [
+      {
+        "label": "person",
+        "x": 73,
+        "y": 149,
+        "width": 125,
+        "height": 284
+      }
+    ],
+    "person_000000358195.jpg": [
+      {
+        "label": "person",
+        "x": 152,
+        "y": 80,
+        "width": 104,
+        "height": 329
+      }
+    ],
+    "person_000000128699.jpg": [
+      {
+        "label": "person",
+        "x": 119,
+        "y": 48,
+        "width": 136,
+        "height": 156
+      }
+    ],
+    "person_000000267191.jpg": [
+      {
+        "label": "person",
+        "x": 394,
+        "y": 41,
+        "width": 86,
+        "height": 143
+      }
+    ],
+    "person_000000107339.jpg": [
+      {
+        "label": "person",
+        "x": 123,
+        "y": 18,
+        "width": 61,
+        "height": 121
+      },
+      {
+        "label": "person",
+        "x": 44,
+        "y": 82,
+        "width": 40,
+        "height": 54
+      }
+    ],
+    "person_000000017436.jpg": [
+      {
+        "label": "person",
+        "x": 83,
+        "y": 368,
+        "width": 50,
+        "height": 109
+      }
+    ],
+    "person_000000153229.jpg": [
+      {
+        "label": "person",
+        "x": 255,
+        "y": 110,
+        "width": 117,
+        "height": 223
+      },
+      {
+        "label": "person",
+        "x": 389,
+        "y": 133,
+        "width": 46,
+        "height": 158
+      },
+      {
+        "label": "person",
+        "x": 175,
+        "y": 23,
+        "width": 78,
+        "height": 271
+      },
+      {
+        "label": "person",
+        "x": 388,
+        "y": 163,
+        "width": 92,
+        "height": 177
+      },
+      {
+        "label": "person",
+        "x": 90,
+        "y": 168,
+        "width": 52,
+        "height": 127
+      },
+      {
+        "label": "person",
+        "x": 89,
+        "y": 155,
+        "width": 62,
+        "height": 132
+      },
+      {
+        "label": "person",
+        "x": 126,
+        "y": 25,
+        "width": 99,
+        "height": 279
+      }
+    ],
+    "person_000000383384.jpg": [
+      {
+        "label": "person",
+        "x": 239,
+        "y": 52,
+        "width": 52,
+        "height": 73
+      },
+      {
+        "label": "person",
+        "x": 350,
+        "y": 149,
+        "width": 64,
+        "height": 121
+      }
+    ],
+    "person_000000391375.jpg": [
+      {
+        "label": "person",
+        "x": 183,
+        "y": 133,
+        "width": 120,
+        "height": 180
+      }
+    ],
+    "person_000000263403.jpg": [
+      {
+        "label": "person",
+        "x": 252,
+        "y": 46,
+        "width": 60,
+        "height": 92
+      }
+    ],
+    "person_000000511076.jpg": [
+      {
+        "label": "person",
+        "x": 264,
+        "y": 55,
+        "width": 143,
+        "height": 228
+      }
+    ],
+    "person_000000164885.jpg": [
+      {
+        "label": "person",
+        "x": 213,
+        "y": 76,
+        "width": 44,
+        "height": 114
+      }
+    ],
+    "person_000000502168.jpg": [
+      {
+        "label": "person",
+        "x": 329,
+        "y": 253,
+        "width": 64,
+        "height": 90
+      },
+      {
+        "label": "person",
+        "x": 419,
+        "y": 215,
+        "width": 41,
+        "height": 116
+      }
+    ],
+    "person_000000506178.jpg": [
+      {
+        "label": "person",
+        "x": 297,
+        "y": 95,
+        "width": 63,
+        "height": 110
+      },
+      {
+        "label": "person",
+        "x": 68,
+        "y": 87,
+        "width": 221,
+        "height": 387
+      }
+    ],
+    "person_000000289343.jpg": [
+      {
+        "label": "person",
+        "x": 153,
+        "y": 176,
+        "width": 46,
+        "height": 133
+      }
+    ],
+    "person_000000448256.jpg": [
+      {
+        "label": "person",
+        "x": 50,
+        "y": 65,
+        "width": 84,
+        "height": 254
+      },
+      {
+        "label": "person",
+        "x": 317,
+        "y": 94,
+        "width": 56,
+        "height": 70
+      },
+      {
+        "label": "person",
+        "x": 201,
+        "y": 61,
+        "width": 159,
+        "height": 192
+      }
+    ],
+    "person_000000253386.jpg": [
+      {
+        "label": "person",
+        "x": 2,
+        "y": 1,
+        "width": 78,
+        "height": 265
+      },
+      {
+        "label": "person",
+        "x": 402,
+        "y": 2,
+        "width": 77,
+        "height": 307
+      }
+    ],
+    "person_000000434204.jpg": [
+      {
+        "label": "person",
+        "x": 113,
+        "y": 2,
+        "width": 115,
+        "height": 215
+      },
+      {
+        "label": "person",
+        "x": 235,
+        "y": 0,
+        "width": 75,
+        "height": 147
+      }
+    ],
+    "person_000000384670.jpg": [
+      {
+        "label": "person",
+        "x": 231,
+        "y": 71,
+        "width": 67,
+        "height": 173
+      }
+    ],
+    "person_000000213171.jpg": [
+      {
+        "label": "person",
+        "x": 133,
+        "y": 140,
+        "width": 114,
+        "height": 287
+      }
+    ],
+    "person_000000388215.jpg": [
+      {
+        "label": "person",
+        "x": 184,
+        "y": 65,
+        "width": 130,
+        "height": 244
+      }
+    ],
+    "person_000000341921.jpg": [
+      {
+        "label": "person",
+        "x": 216,
+        "y": 184,
+        "width": 88,
+        "height": 107
+      }
+    ],
+    "person_000000193181.jpg": [
+      {
+        "label": "person",
+        "x": 16,
+        "y": 83,
+        "width": 215,
+        "height": 292
+      }
+    ]
+  }
+}

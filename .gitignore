@@ -1,0 +1,11 @@
+# Cache anotasi COCO berukuran besar (>100MB, melebihi batas GitHub)
+dataset_tools/.dataset_cache/
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
