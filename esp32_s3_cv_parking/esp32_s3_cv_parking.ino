@@ -25,8 +25,8 @@ constexpr int PIN_SINKRONISASI_VERTIKAL_KAMERA = 6;
 constexpr int PIN_REFERENSI_HORIZONTAL_KAMERA = 7;
 constexpr int PIN_DETAK_PIKSEL_KAMERA = 13;
 
-constexpr char NAMA_JARINGAN_NIRKABEL[] = "nathanael";
-constexpr char KATA_SANDI_JARINGAN_NIRKABEL[] = "nyenyenye";
+constexpr char NAMA_JARINGAN_NIRKABEL[] = "dhea1";
+constexpr char KATA_SANDI_JARINGAN_NIRKABEL[] = "19061998";
 constexpr char NAMA_TITIK_AKSES_PRATINJAU[] = "SmartParking-Kamera";
 constexpr char KATA_SANDI_TITIK_AKSES_PRATINJAU[] = "12345678";
 constexpr char ALAMAT_SERVER_PARKIR[] = "https://smart-parking-pied-phi.vercel.app/api/parking/update";
